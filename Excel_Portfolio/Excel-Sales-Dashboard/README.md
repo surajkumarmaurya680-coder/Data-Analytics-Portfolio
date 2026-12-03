@@ -14,7 +14,7 @@ The dashboard provides insights into revenue, cost of goods sold, gross profit, 
 
 ## Dashboard Preview
 
-![Retail Sales Dashboard](Dashboard-preview.png)
+Excel_Portfolio/Excel-Sales-Dashboard/Dashboard-Preview.png
 
 ## Key Performance Indicators (KPIs)
 
