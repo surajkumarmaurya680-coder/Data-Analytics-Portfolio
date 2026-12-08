@@ -1,0 +1,1004 @@
+Order_ID,Date,Product,Category,Quantity,Price,Sales,City,Payment_Mode,Order_Status
+ORD1001,2025-07-08,Kurta,Clothing,3,1299.0,3897,Kolkata,Debit Card,Delivered
+ORD1002,2025-12-26,Headphones,Electronics,5,499.0,2495,Patna,Net Banking,Delivered
+ORD1003,2025-10-04,Novel,Books,2,2999.0,5998,Kolkata,Net Banking,Delivered
+ORD1004,2025-06-19,T-Shirt,Clothing,3,2499.0,7497,Mumbai,Cash on Delivery,Delivered
+ORD1005,2025-11-03,Mixer Grinder,Home & Kitchen,3,599.0,1797,Hyderabad,Credit Card,Delivered
+ORD1006,2025-09-22,Novel,Books,2,1999.0,3998,Delhi,Cash on Delivery,Delivered
+ORD1007,2025-02-04,Power Bank,Electronics,4,1299.0,5196,Bengaluru,Credit Card,Cancelled
+ORD1008,2025-11-06,Water Bottle,Home & Kitchen,2,499.0,998,Delhi,Credit Card,Delivered
+ORD1009,2025-08-03,Jeans,Clothing,4,1299.0,5196,Pune,Net Banking,Delivered
+ORD1010,2025-08-05,Jeans,Clothing,5,1299.0,6495,Hyderabad,Net Banking,Delivered
+ORD1011,2025-01-09,Face Wash,Beauty,1,999.0,999,Pune,Debit Card,Delivered
+ORD1012,2025-09-18,Headphones,Electronics,3,199.0,597,Kolkata,UPI,Cancelled
+ORD1013,2025-02-02,Python Basics,Books,4,299.0,1196,Kanpur,Net Banking,Delivered
+ORD1014,2025-08-15,Moisturizer,Beauty,3,199.0,597,Mumbai,UPI,Delivered
+ORD1015,2025-02-11,Moisturizer,Beauty,1,1999.0,1999,Mumbai,UPI,Delivered
+ORD1016,2025-08-19,Jacket,Clothing,5,999.0,4995,Bengaluru,Net Banking,Delivered
+ORD1017,2025-10-11,Headphones,Electronics,3,799.0,2397,Hyderabad,Net Banking,Cancelled
+ORD1018,2025-12-06,Novel,Books,4,2999.0,11996,,Cash on Delivery,Cancelled
+ORD1019,2025-10-10,T-Shirt,Clothing,1,1599.0,1599,Bengaluru,Net Banking,Delivered
+ORD1020,2025-08-13,SQL Guide,Books,1,599.0,599,Pune,Debit Card,Delivered
+ORD1021,2025-11-14,T-Shirt,Clothing,4,199.0,796,Bengaluru,Cash on Delivery,Returned
+ORD1022,2025-04-11,Jeans,Clothing,3,199.0,597,Lucknow,Debit Card,Delivered
+ORD1023,2025-12-09,Water Bottle,Home & Kitchen,4,799.0,3196,Lucknow,UPI,Delivered
+ORD1024,2025-08-06,Keyboard,Electronics,5,2999.0,14995,Kanpur,Cash on Delivery,Returned
+ORD1025,2025-10-07,Headphones,Electronics,1,799.0,799,Delhi,Debit Card,Delivered
+ORD1026,2025-07-06,Face Wash,Beauty,1,2999.0,2999,Mumbai,Cash on Delivery,Delivered
+ORD1027,2025-05-27,Jacket,Clothing,3,1999.0,5997,Kanpur,Cash on Delivery,Delivered
+ORD1028,2025-05-31,Data Analytics,Books,1,2499.0,2499,Kolkata,Debit Card,Delivered
+ORD1029,2025-03-01,Keyboard,Electronics,1,499.0,499,Lucknow,Cash on Delivery,Delivered
+ORD1030,2025-04-09,Bedsheet,Home & Kitchen,1,1599.0,1599,Mumbai,Cash on Delivery,Delivered
+ORD1031,2025-04-23,Python Basics,Books,4,2499.0,9996,Patna,Cash on Delivery,Delivered
+ORD1032,2025-12-15,Mixer Grinder,Home & Kitchen,3,,4797,Delhi,Credit Card,Delivered
+ORD1033,2025-06-10,Lamp,Home & Kitchen,1,499.0,499,Jaipur,Cash on Delivery,Delivered
+ORD1034,2025-06-25,Shoes,Clothing,1,199.0,199,Mumbai,Net Banking,Delivered
+ORD1035,2025-10-04,Shoes,Clothing,3,299.0,897,Lucknow,Net Banking,Delivered
+ORD1036,2025-07-11,Headphones,Electronics,4,399.0,1596,Lucknow,Cash on Delivery,Delivered
+ORD1037,2025-04-09,Excel Handbook,Books,5,799.0,3995,Jaipur,Net Banking,Delivered
+ORD1038,2025-04-26,Kurta,Clothing,3,2999.0,8997,Jaipur,UPI,Delivered
+ORD1039,2025-08-11,Jeans,Clothing,1,1999.0,1999,Mumbai,Credit Card,Delivered
+ORD1040,2025-09-30,Water Bottle,Home & Kitchen,3,1999.0,5997,Hyderabad,Debit Card,Delivered
+ORD1041,2025-01-26,Perfume,Beauty,2,999.0,1998,Hyderabad,Net Banking,Delivered
+ORD1042,2025-11-17,Wireless Mouse,Electronics,4,499.0,1996,Mumbai,Cash on Delivery,Delivered
+ORD1043,2025-03-04,Bedsheet,Home & Kitchen,1,1999.0,1999,Patna,Credit Card,Returned
+ORD1044,2025-11-22,Python Basics,Books,4,1999.0,7996,Jaipur,UPI,Delivered
+ORD1045,2025-01-05,Sunscreen,Beauty,4,2999.0,11996,Patna,Net Banking,Delivered
+ORD1046,2025-05-04,Headphones,Electronics,4,299.0,1196,Mumbai,UPI,Delivered
+ORD1047,2025-12-12,Shoes,Clothing,4,1999.0,7996,Jaipur,UPI,Delivered
+ORD1048,2025-01-01,Mixer Grinder,Home & Kitchen,2,1999.0,3998,Patna,UPI,Delivered
+ORD1049,2025-07-11,Lamp,Home & Kitchen,1,999.0,999,Patna,Net Banking,Delivered
+ORD1050,2025-03-27,Jacket,Clothing,2,399.0,798,Jaipur,UPI,Delivered
+ORD1051,2025-08-06,Jacket,Clothing,5,2999.0,14995,Jaipur,Cash on Delivery,Delivered
+ORD1052,2025-09-03,Smart Watch,Electronics,2,1999.0,3998,Delhi,Cash on Delivery,Delivered
+ORD1053,2025-04-06,Jeans,Clothing,3,1999.0,5997,Jaipur,Net Banking,Delivered
+ORD1054,2025-06-09,Keyboard,Electronics,1,2999.0,2999,Pune,Cash on Delivery,Cancelled
+ORD1055,2025-06-28,Jacket,Clothing,1,199.0,199,Mumbai,UPI,Delivered
+ORD1056,2025-10-12,Data Analytics,Books,3,2999.0,8997,Delhi,Net Banking,Delivered
+ORD1057,2025-09-21,Headphones,Electronics,1,1999.0,1999,Kolkata,Credit Card,Delivered
+ORD1058,2025-07-15,Shoes,Clothing,1,999.0,999,Delhi,Net Banking,Delivered
+ORD1059,2025-09-06,Novel,Books,1,599.0,599,Jaipur,UPI,Delivered
+ORD1060,2025-02-05,Bedsheet,Home & Kitchen,1,399.0,399,Kanpur,Net Banking,Delivered
+ORD1061,2025-12-27,Smart Watch,Electronics,1,399.0,399,Lucknow,Cash on Delivery,Delivered
+ORD1062,2025-06-26,Perfume,Beauty,3,399.0,1197,Hyderabad,Debit Card,Delivered
+ORD1063,2025-05-24,Power Bank,Electronics,4,399.0,1596,Mumbai,Cash on Delivery,Delivered
+ORD1064,2025-02-22,Shoes,Clothing,5,499.0,2495,Hyderabad,Net Banking,Delivered
+ORD1065,2025-06-12,Data Analytics,Books,2,599.0,1198,Delhi,Cash on Delivery,Cancelled
+ORD1066,2025-09-10,Water Bottle,Home & Kitchen,4,199.0,796,Pune,Credit Card,Delivered
+ORD1067,2025-01-05,Shoes,Clothing,2,299.0,598,Patna,Debit Card,Delivered
+ORD1068,2025-05-25,Lamp,Home & Kitchen,1,799.0,799,Hyderabad,Net Banking,Cancelled
+ORD1069,2025-07-01,Sunscreen,Beauty,3,2999.0,8997,Kolkata,Credit Card,Delivered
+ORD1070,2025-08-08,Shoes,Clothing,5,299.0,1495,Bengaluru,Cash on Delivery,Delivered
+ORD1071,2025-12-14,Face Wash,Beauty,1,399.0,399,Lucknow,UPI,Returned
+ORD1072,2025-06-22,Excel Handbook,Books,2,2999.0,5998,Jaipur,Net Banking,Returned
+ORD1073,2025-05-27,Excel Handbook,Books,4,399.0,1596,Delhi,UPI,Returned
+ORD1074,2025-09-16,Wireless Mouse,Electronics,5,799.0,3995,Hyderabad,Debit Card,Cancelled
+ORD1075,2025-01-08,Jacket,Clothing,4,599.0,2396,Bengaluru,Credit Card,Delivered
+ORD1076,2025-08-08,Jacket,Clothing,2,2999.0,5998,Bengaluru,Debit Card,Delivered
+ORD1077,2025-07-31,Mixer Grinder,Home & Kitchen,1,199.0,199,Mumbai,Net Banking,Delivered
+ORD1078,2025-01-10,SQL Guide,Books,5,1599.0,7995,Delhi,Debit Card,Cancelled
+ORD1079,2025-08-12,Wireless Mouse,Electronics,1,299.0,299,Jaipur,Credit Card,Returned
+ORD1080,2025-04-08,Shoes,Clothing,3,199.0,597,Lucknow,Net Banking,Delivered
+ORD1081,2025-12-17,Power Bank,Electronics,1,599.0,599,Mumbai,Net Banking,Delivered
+ORD1082,2025-03-24,Lamp,Home & Kitchen,5,1999.0,9995,Hyderabad,UPI,Delivered
+ORD1083,2025-10-15,Excel Handbook,Books,4,199.0,796,Pune,Credit Card,Delivered
+ORD1084,2025-09-25,Shoes,Clothing,3,299.0,897,Jaipur,Debit Card,Delivered
+ORD1085,2025-03-16,Kurta,Clothing,5,299.0,1495,Patna,Cash on Delivery,Delivered
+ORD1086,2025-10-13,Data Analytics,Books,2,299.0,598,Mumbai,Credit Card,Delivered
+ORD1087,2025-04-16,T-Shirt,Clothing,4,999.0,3996,Jaipur,Net Banking,Delivered
+ORD1088,2025-12-06,Wireless Mouse,Electronics,2,199.0,398,Delhi,Net Banking,Delivered
+ORD1089,2025-04-21,Shoes,Clothing,3,2499.0,7497,,Debit Card,Delivered
+ORD1090,2025-10-08,Power Bank,Electronics,4,1299.0,5196,Mumbai,Debit Card,Cancelled
+ORD1091,2025-02-20,Water Bottle,Home & Kitchen,5,1999.0,9995,Jaipur,Credit Card,Delivered
+ORD1092,2025-01-01,Kurta,Clothing,5,799.0,3995,Kolkata,Credit Card,Delivered
+ORD1093,2025-03-14,Keyboard,Electronics,5,2499.0,12495,Hyderabad,Debit Card,Delivered
+ORD1094,2025-10-19,Excel Handbook,Books,1,1999.0,1999,Lucknow,Debit Card,Delivered
+ORD1095,2025-03-19,Keyboard,Electronics,4,999.0,3996,Kolkata,Debit Card,Delivered
+ORD1096,2025-10-01,Shoes,Clothing,3,2999.0,8997,Mumbai,Debit Card,Delivered
+ORD1097,2025-07-21,Wireless Mouse,Electronics,5,2999.0,14995,Lucknow,Credit Card,Delivered
+ORD1098,2025-01-25,Mixer Grinder,Home & Kitchen,1,499.0,499,Mumbai,UPI,Delivered
+ORD1099,2025-08-24,Jacket,Clothing,2,1299.0,2598,Hyderabad,Net Banking,Delivered
+ORD1100,2025-11-11,Jeans,Clothing,2,2499.0,4998,Jaipur,UPI,Returned
+ORD1101,2025-11-14,Smart Watch,Electronics,4,2499.0,9996,Pune,UPI,Delivered
+ORD1102,2025-08-11,Headphones,Electronics,5,499.0,2495,Bengaluru,Cash on Delivery,Cancelled
+ORD1103,2025-07-13,Python Basics,Books,3,1599.0,4797,Pune,Credit Card,Delivered
+ORD1104,2025-04-28,Jacket,Clothing,5,799.0,3995,Bengaluru,UPI,Delivered
+ORD1105,2025-05-22,Sunscreen,Beauty,1,1999.0,1999,Jaipur,Debit Card,Delivered
+ORD1106,2025-06-10,Excel Handbook,Books,3,399.0,1197,Pune,Credit Card,Delivered
+ORD1107,2025-01-13,Water Bottle,Home & Kitchen,4,299.0,1196,Bengaluru,UPI,Delivered
+ORD1108,2025-02-07,Wireless Mouse,Electronics,1,1599.0,1599,Lucknow,Net Banking,Delivered
+ORD1109,2025-05-17,Sunscreen,Beauty,2,599.0,1198,Mumbai,Debit Card,Delivered
+ORD1110,2025-09-24,Novel,Books,5,1299.0,6495,Mumbai,Net Banking,Delivered
+ORD1111,2025-03-03,Headphones,Electronics,3,1999.0,5997,Kolkata,UPI,Delivered
+ORD1112,2025-12-19,Bedsheet,Home & Kitchen,5,799.0,3995,Lucknow,UPI,Delivered
+ORD1113,2025-04-14,Jeans,Clothing,5,1299.0,6495,Mumbai,Debit Card,Delivered
+ORD1114,2025-08-19,Water Bottle,Home & Kitchen,4,199.0,796,Patna,UPI,Delivered
+ORD1115,2025-10-16,Kurta,Clothing,3,999.0,2997,Patna,Credit Card,Delivered
+ORD1116,2025-04-28,Moisturizer,Beauty,2,199.0,398,Bengaluru,Net Banking,Delivered
+ORD1117,2025-11-28,Smart Watch,Electronics,5,499.0,2495,Mumbai,Debit Card,Delivered
+ORD1118,2025-03-10,Water Bottle,Home & Kitchen,3,2499.0,7497,Kolkata,Credit Card,Delivered
+ORD1119,2025-07-29,Novel,Books,2,1299.0,2598,Pune,Cash on Delivery,Delivered
+ORD1120,2025-05-13,Cookware Set,Home & Kitchen,4,499.0,1996,Pune,Credit Card,Cancelled
+ORD1121,2025-02-20,Shampoo,Beauty,1,799.0,799,Pune,UPI,Delivered
+ORD1122,2025-12-12,Python Basics,Books,5,599.0,2995,Patna,UPI,Delivered
+ORD1123,2025-11-05,Shoes,Clothing,5,1599.0,7995,Bengaluru,UPI,Delivered
+ORD1124,2025-01-25,Wireless Mouse,Electronics,3,499.0,1497,Patna,Credit Card,Delivered
+ORD1125,2025-01-17,Shoes,Clothing,2,2499.0,4998,Mumbai,UPI,Delivered
+ORD1126,2025-10-12,Kurta,Clothing,1,199.0,199,Patna,Credit Card,Delivered
+ORD1127,2025-12-03,Smart Watch,Electronics,1,999.0,999,Lucknow,Cash on Delivery,Returned
+ORD1128,2025-02-18,Jacket,Clothing,5,1299.0,6495,Kanpur,Debit Card,Delivered
+ORD1129,2025-10-13,Headphones,Electronics,5,199.0,995,Mumbai,Credit Card,Delivered
+ORD1130,2025-04-23,Shoes,Clothing,2,299.0,598,Patna,Debit Card,Delivered
+ORD1131,2025-12-25,Wireless Mouse,Electronics,5,999.0,4995,Kolkata,Credit Card,Delivered
+ORD1132,2025-03-28,Data Analytics,Books,4,199.0,796,Delhi,Net Banking,Returned
+ORD1133,2025-09-12,T-Shirt,Clothing,3,1299.0,3897,Patna,UPI,Delivered
+ORD1134,2025-04-02,Moisturizer,Beauty,3,199.0,597,Delhi,Debit Card,Delivered
+ORD1135,2025-06-14,Headphones,Electronics,4,499.0,1996,Kanpur,Credit Card,Delivered
+ORD1136,2025-04-22,Wireless Mouse,Electronics,5,399.0,1995,Bengaluru,Net Banking,Delivered
+ORD1137,2025-01-11,Jeans,Clothing,1,599.0,599,Delhi,Debit Card,Delivered
+ORD1138,2025-10-20,Cookware Set,Home & Kitchen,4,599.0,2396,Hyderabad,Credit Card,Delivered
+ORD1139,2025-12-08,SQL Guide,Books,4,1999.0,7996,Lucknow,Credit Card,Delivered
+ORD1140,2025-04-25,Bedsheet,Home & Kitchen,1,299.0,299,Hyderabad,Credit Card,Delivered
+ORD1141,2025-06-03,Mixer Grinder,Home & Kitchen,3,499.0,1497,Delhi,Net Banking,Delivered
+ORD1142,2025-12-22,Keyboard,Electronics,5,1999.0,9995,Delhi,UPI,Delivered
+ORD1143,2025-04-27,Jeans,Clothing,4,999.0,3996,Jaipur,Debit Card,Delivered
+ORD1144,2025-08-25,SQL Guide,Books,2,2999.0,5998,Kanpur,Credit Card,Delivered
+ORD1145,2025-07-09,Data Analytics,Books,5,2999.0,14995,Delhi,Cash on Delivery,Delivered
+ORD1146,2025-10-19,Python Basics,Books,3,599.0,1797,Jaipur,Debit Card,Delivered
+ORD1147,2025-10-22,Jacket,Clothing,1,2499.0,2499,Patna,Credit Card,Delivered
+ORD1148,2025-02-05,Kurta,Clothing,1,1999.0,1999,Mumbai,Debit Card,Delivered
+ORD1149,2025-07-20,Face Wash,Beauty,3,2499.0,7497,Jaipur,UPI,Delivered
+ORD1150,2025-03-02,Wireless Mouse,Electronics,1,1599.0,1599,Kolkata,UPI,Delivered
+ORD1151,2025-04-18,Headphones,Electronics,2,599.0,1198,Patna,Credit Card,Delivered
+ORD1152,2025-11-01,Smart Watch,Electronics,4,2499.0,9996,Kolkata,UPI,Delivered
+ORD1153,2025-05-29,Jacket,Clothing,3,1299.0,3897,Jaipur,UPI,Delivered
+ORD1154,2025-12-31,Novel,Books,3,1999.0,5997,Kolkata,UPI,Delivered
+ORD1155,2025-09-27,Smart Watch,Electronics,2,999.0,1998,Kanpur,UPI,Delivered
+ORD1156,2025-03-23,Keyboard,Electronics,3,999.0,2997,Bengaluru,Debit Card,Delivered
+ORD1157,2025-04-18,Jeans,Clothing,1,1299.0,1299,Delhi,Debit Card,Delivered
+ORD1158,2025-01-15,Water Bottle,Home & Kitchen,4,999.0,3996,Bengaluru,Net Banking,Delivered
+ORD1159,2025-01-16,Lamp,Home & Kitchen,2,199.0,398,Delhi,Debit Card,Delivered
+ORD1160,2025-04-06,SQL Guide,Books,5,299.0,1495,Kanpur,Cash on Delivery,Delivered
+ORD1161,2025-08-24,Wireless Mouse,Electronics,5,599.0,2995,Pune,Cash on Delivery,Delivered
+ORD1162,2025-12-06,Data Analytics,Books,1,999.0,999,Lucknow,Debit Card,Delivered
+ORD1163,2025-10-20,Jeans,Clothing,4,299.0,1196,Lucknow,Net Banking,Delivered
+ORD1164,2025-12-10,Python Basics,Books,1,1599.0,1599,Kolkata,Net Banking,Delivered
+ORD1165,2025-10-22,Moisturizer,Beauty,4,799.0,3196,Pune,Debit Card,Delivered
+ORD1166,2025-02-21,Data Analytics,Books,1,999.0,999,Pune,Cash on Delivery,Delivered
+ORD1167,2025-04-17,Perfume,Beauty,3,1999.0,5997,Kolkata,UPI,Delivered
+ORD1168,2025-02-23,Headphones,Electronics,5,599.0,2995,Lucknow,UPI,Returned
+ORD1169,2025-06-27,Data Analytics,Books,1,2499.0,2499,Lucknow,Debit Card,Delivered
+ORD1170,2025-11-25,Perfume,Beauty,5,1599.0,7995,Jaipur,Credit Card,Cancelled
+ORD1171,2025-01-29,Shoes,Clothing,3,2999.0,8997,Hyderabad,Credit Card,Cancelled
+ORD1172,2025-08-14,Python Basics,Books,1,599.0,599,Patna,Debit Card,Delivered
+ORD1173,2025-02-06,Shampoo,Beauty,2,799.0,1598,Jaipur,Net Banking,Delivered
+ORD1174,2025-07-05,Excel Handbook,Books,5,399.0,1995,Pune,Credit Card,Delivered
+ORD1175,2025-09-19,Lamp,Home & Kitchen,5,199.0,995,Pune,Cash on Delivery,Delivered
+ORD1176,2025-02-14,SQL Guide,Books,1,2499.0,2499,Kolkata,Cash on Delivery,Delivered
+ORD1177,2025-02-14,Cookware Set,Home & Kitchen,5,2499.0,12495,Mumbai,Credit Card,Delivered
+ORD1178,2025-03-23,Headphones,Electronics,5,999.0,4995,Kanpur,Credit Card,Delivered
+ORD1179,2025-01-17,Shoes,Clothing,1,1599.0,1599,Delhi,Cash on Delivery,Delivered
+ORD1180,2025-03-15,Smart Watch,Electronics,3,799.0,2397,Delhi,Cash on Delivery,Delivered
+ORD1181,2025-07-15,Lamp,Home & Kitchen,5,799.0,3995,Bengaluru,Credit Card,Delivered
+ORD1182,2025-07-12,Python Basics,Books,4,799.0,3196,Pune,Debit Card,Delivered
+ORD1183,2025-09-08,Excel Handbook,Books,4,499.0,1996,Kanpur,Net Banking,Delivered
+ORD1184,2025-01-26,Headphones,Electronics,3,1999.0,5997,Delhi,Net Banking,Delivered
+ORD1185,2025-02-08,SQL Guide,Books,5,1599.0,7995,Bengaluru,Credit Card,Delivered
+ORD1186,2025-07-14,Sunscreen,Beauty,3,2499.0,7497,Pune,Cash on Delivery,Returned
+ORD1187,2025-09-19,Perfume,Beauty,3,499.0,1497,Jaipur,Debit Card,Delivered
+ORD1188,2025-01-15,Jeans,Clothing,4,799.0,3196,Mumbai,UPI,Delivered
+ORD1189,2025-07-27,Cookware Set,Home & Kitchen,2,2999.0,5998,Hyderabad,UPI,Delivered
+ORD1190,2025-07-18,Headphones,Electronics,2,499.0,998,Jaipur,Cash on Delivery,Delivered
+ORD1191,2025-09-30,Novel,Books,1,999.0,999,Bengaluru,Cash on Delivery,Delivered
+ORD1192,2025-04-27,Mixer Grinder,Home & Kitchen,4,799.0,3196,Pune,Debit Card,Delivered
+ORD1193,2025-11-16,Python Basics,Books,5,299.0,1495,Patna,Debit Card,Delivered
+ORD1194,2025-09-24,Mixer Grinder,Home & Kitchen,4,799.0,3196,Pune,UPI,Delivered
+ORD1195,2025-06-10,Wireless Mouse,Electronics,4,499.0,1996,Delhi,Cash on Delivery,Delivered
+ORD1196,2025-03-18,Wireless Mouse,Electronics,1,1599.0,1599,Patna,Credit Card,Delivered
+ORD1197,2025-05-23,Data Analytics,Books,2,299.0,598,Kanpur,Cash on Delivery,Delivered
+ORD1198,2025-05-03,Headphones,Electronics,5,399.0,1995,Patna,UPI,Delivered
+ORD1199,2025-09-21,Wireless Mouse,Electronics,2,2999.0,5998,Bengaluru,Debit Card,Cancelled
+ORD1200,2025-11-10,Shoes,Clothing,4,499.0,1996,Mumbai,UPI,Delivered
+ORD1201,2025-01-12,Headphones,Electronics,2,799.0,1598,Hyderabad,Net Banking,Delivered
+ORD1202,2025-08-09,Bedsheet,Home & Kitchen,4,1299.0,5196,Kanpur,Debit Card,Delivered
+ORD1203,2025-02-06,Keyboard,Electronics,3,799.0,2397,Hyderabad,Debit Card,Returned
+ORD1204,2025-04-03,Water Bottle,Home & Kitchen,3,399.0,1197,Lucknow,Cash on Delivery,Delivered
+ORD1205,2025-10-20,Smart Watch,Electronics,2,1299.0,2598,Bengaluru,Cash on Delivery,Delivered
+ORD1206,2025-09-07,Wireless Mouse,Electronics,3,1599.0,4797,Bengaluru,Credit Card,Delivered
+ORD1207,2025-07-05,Cookware Set,Home & Kitchen,2,399.0,798,Mumbai,Net Banking,Cancelled
+ORD1208,2025-10-09,Kurta,Clothing,1,399.0,399,Kanpur,Credit Card,Delivered
+ORD1209,2025-02-10,Keyboard,Electronics,5,599.0,2995,Pune,UPI,Delivered
+ORD1210,2025-01-28,Mixer Grinder,Home & Kitchen,3,1599.0,4797,Jaipur,Net Banking,Delivered
+ORD1211,2025-10-30,Jacket,Clothing,4,999.0,3996,Kolkata,Debit Card,Delivered
+ORD1212,2025-11-28,Jeans,Clothing,5,1999.0,9995,Lucknow,Net Banking,Delivered
+ORD1213,2025-11-09,Headphones,Electronics,4,199.0,796,Bengaluru,Cash on Delivery,Delivered
+ORD1214,2025-06-14,Smart Watch,Electronics,5,2999.0,14995,Pune,Cash on Delivery,Delivered
+ORD1215,2025-11-30,Jacket,Clothing,3,499.0,1497,Jaipur,Cash on Delivery,Delivered
+ORD1216,2025-09-02,Wireless Mouse,Electronics,3,799.0,2397,Lucknow,UPI,Delivered
+ORD1217,2025-06-30,Cookware Set,Home & Kitchen,2,499.0,998,Delhi,UPI,Delivered
+ORD1218,2025-10-21,Mixer Grinder,Home & Kitchen,3,299.0,897,Bengaluru,Credit Card,Delivered
+ORD1219,2025-09-21,Keyboard,Electronics,5,199.0,995,Patna,Net Banking,Delivered
+ORD1220,2025-04-29,Data Analytics,Books,1,999.0,999,Kolkata,Credit Card,Cancelled
+ORD1221,2025-11-24,Keyboard,Electronics,1,2999.0,2999,Bengaluru,UPI,Delivered
+ORD1222,2025-03-31,Lamp,Home & Kitchen,5,1599.0,7995,Delhi,Credit Card,Delivered
+ORD1223,2025-03-30,Mixer Grinder,Home & Kitchen,1,1599.0,1599,Hyderabad,Net Banking,Delivered
+ORD1224,2025-04-08,Mixer Grinder,Home & Kitchen,3,499.0,1497,Bengaluru,Debit Card,Delivered
+ORD1225,2025-10-06,Shampoo,Beauty,5,1599.0,7995,Lucknow,UPI,Delivered
+ORD1226,2025-07-18,T-Shirt,Clothing,4,1999.0,7996,Mumbai,Cash on Delivery,Delivered
+ORD1227,2025-10-18,Mixer Grinder,Home & Kitchen,1,199.0,199,Kolkata,Debit Card,Delivered
+ORD1228,2025-01-03,Water Bottle,Home & Kitchen,2,1599.0,3198,Pune,Credit Card,Delivered
+ORD1229,2025-06-02,Kurta,Clothing,5,1999.0,9995,Delhi,Net Banking,Delivered
+ORD1230,2025-11-22,Power Bank,Electronics,3,999.0,2997,Jaipur,Debit Card,Delivered
+ORD1231,2025-10-19,Smart Watch,Electronics,4,1599.0,6396,Bengaluru,Net Banking,Cancelled
+ORD1232,2025-02-21,Shoes,Clothing,2,499.0,998,Mumbai,Credit Card,Delivered
+ORD1233,2025-03-18,Water Bottle,Home & Kitchen,2,199.0,398,Hyderabad,Debit Card,Delivered
+ORD1234,2025-06-08,Power Bank,Electronics,2,999.0,1998,Pune,UPI,Delivered
+ORD1235,2025-09-20,Water Bottle,Home & Kitchen,4,499.0,1996,Pune,Net Banking,Delivered
+ORD1236,2025-04-28,Bedsheet,Home & Kitchen,5,999.0,4995,Hyderabad,Credit Card,Delivered
+ORD1237,2025-05-05,Keyboard,Electronics,2,1599.0,3198,Pune,UPI,Cancelled
+ORD1238,2025-06-01,Smart Watch,Electronics,4,299.0,1196,Kanpur,Credit Card,Delivered
+ORD1239,2025-08-30,Moisturizer,Beauty,4,1999.0,7996,Lucknow,Debit Card,Delivered
+ORD1240,2025-05-30,Python Basics,Books,5,199.0,995,Mumbai,Cash on Delivery,Delivered
+ORD1241,2025-03-19,Headphones,Electronics,2,1599.0,3198,,UPI,Delivered
+ORD1242,2025-11-19,SQL Guide,Books,5,299.0,1495,Kanpur,UPI,Delivered
+ORD1243,2025-08-06,Cookware Set,Home & Kitchen,3,499.0,1497,Kanpur,Net Banking,Delivered
+ORD1244,2025-03-14,Smart Watch,Electronics,1,499.0,499,Patna,UPI,Delivered
+ORD1245,2025-05-10,Lamp,Home & Kitchen,1,2999.0,2999,Jaipur,Credit Card,Delivered
+ORD1246,2025-09-16,Cookware Set,Home & Kitchen,5,1999.0,9995,Delhi,Cash on Delivery,Delivered
+ORD1247,2025-10-13,Mixer Grinder,Home & Kitchen,3,299.0,897,Patna,Cash on Delivery,Delivered
+ORD1248,2025-11-07,Smart Watch,Electronics,5,1599.0,7995,Hyderabad,Cash on Delivery,Delivered
+ORD1249,2025-05-24,Jacket,Clothing,4,399.0,1596,Kanpur,Cash on Delivery,Delivered
+ORD1250,2025-09-05,Excel Handbook,Books,4,1299.0,5196,Hyderabad,Net Banking,Delivered
+ORD1251,2025-09-29,Keyboard,Electronics,1,599.0,599,Bengaluru,Credit Card,Delivered
+ORD1252,2025-04-24,Power Bank,Electronics,1,999.0,999,Hyderabad,Net Banking,Delivered
+ORD1253,2025-11-27,T-Shirt,Clothing,1,199.0,199,Kanpur,Credit Card,Delivered
+ORD1254,2025-11-12,Bedsheet,Home & Kitchen,3,799.0,2397,Kolkata,Cash on Delivery,Delivered
+ORD1255,2025-06-07,Data Analytics,Books,2,399.0,798,Patna,Debit Card,Delivered
+ORD1256,2025-06-12,Sunscreen,Beauty,1,599.0,599,Delhi,Debit Card,Delivered
+ORD1257,2025-01-25,Jacket,Clothing,2,1999.0,3998,Patna,UPI,Delivered
+ORD1258,2025-01-25,Python Basics,Books,5,499.0,2495,Delhi,Net Banking,Delivered
+ORD1259,2025-01-12,Wireless Mouse,Electronics,4,2999.0,11996,Bengaluru,Credit Card,Returned
+ORD1260,2025-03-01,Kurta,Clothing,3,299.0,897,Mumbai,Net Banking,Delivered
+ORD1261,2025-09-24,Shampoo,Beauty,1,299.0,299,Pune,UPI,Delivered
+ORD1262,2025-11-25,T-Shirt,Clothing,3,599.0,1797,Mumbai,Cash on Delivery,Delivered
+ORD1263,2025-12-25,Cookware Set,Home & Kitchen,1,599.0,599,Bengaluru,Cash on Delivery,Delivered
+ORD1264,2025-07-10,Water Bottle,Home & Kitchen,5,499.0,2495,Mumbai,Debit Card,Delivered
+ORD1265,2025-05-13,Kurta,Clothing,5,799.0,3995,Delhi,Debit Card,Delivered
+ORD1266,2025-11-10,Kurta,Clothing,2,999.0,1998,Jaipur,UPI,Delivered
+ORD1267,2025-06-30,Jeans,Clothing,2,599.0,1198,Bengaluru,UPI,Delivered
+ORD1268,2025-11-04,Power Bank,Electronics,3,599.0,1797,Jaipur,Credit Card,Delivered
+ORD1269,2025-03-23,Keyboard,Electronics,4,2999.0,11996,Hyderabad,Net Banking,Delivered
+ORD1270,2025-04-23,Jeans,Clothing,5,1999.0,9995,Lucknow,UPI,Returned
+ORD1271,2025-01-10,Data Analytics,Books,4,199.0,796,Pune,Net Banking,Cancelled
+ORD1272,2025-07-19,Shampoo,Beauty,3,799.0,2397,Lucknow,Cash on Delivery,Delivered
+ORD1273,2025-03-28,Kurta,Clothing,3,599.0,1797,Pune,UPI,Delivered
+ORD1274,2025-06-01,Face Wash,Beauty,5,399.0,1995,Bengaluru,Net Banking,Delivered
+ORD1275,2025-07-30,Jacket,Clothing,3,499.0,1497,Mumbai,Debit Card,Delivered
+ORD1276,2025-04-21,Kurta,Clothing,2,799.0,1598,Lucknow,UPI,Delivered
+ORD1277,2025-10-19,Data Analytics,Books,3,199.0,597,Hyderabad,UPI,Delivered
+ORD1278,2025-06-13,Data Analytics,Books,2,599.0,1198,Pune,Credit Card,Delivered
+ORD1279,2025-01-11,Lamp,Home & Kitchen,4,299.0,1196,Lucknow,Credit Card,Delivered
+ORD1280,2025-04-24,Wireless Mouse,Electronics,3,2999.0,8997,Bengaluru,Net Banking,Cancelled
+ORD1281,2025-05-02,Bedsheet,Home & Kitchen,1,1299.0,1299,Kanpur,UPI,Delivered
+ORD1282,2025-05-06,Jeans,Clothing,5,599.0,2995,Pune,Cash on Delivery,Delivered
+ORD1283,2025-12-14,Headphones,Electronics,1,799.0,799,Delhi,Credit Card,Delivered
+ORD1284,2025-04-05,Power Bank,Electronics,3,299.0,897,Kanpur,Cash on Delivery,Delivered
+ORD1285,2025-07-03,Moisturizer,Beauty,5,199.0,995,Patna,Debit Card,Delivered
+ORD1286,2025-04-21,Power Bank,Electronics,1,599.0,599,Kolkata,UPI,Delivered
+ORD1287,2025-04-14,Moisturizer,Beauty,1,499.0,499,Kolkata,Credit Card,Delivered
+ORD1288,2025-08-07,Keyboard,Electronics,5,999.0,4995,Hyderabad,Net Banking,Delivered
+ORD1289,2025-11-10,Cookware Set,Home & Kitchen,2,1999.0,3998,Lucknow,UPI,Delivered
+ORD1290,2025-08-31,Python Basics,Books,4,2499.0,9996,Patna,Debit Card,Delivered
+ORD1291,2025-01-20,Novel,Books,5,499.0,2495,Patna,Debit Card,Delivered
+ORD1292,2025-02-07,Smart Watch,Electronics,5,1999.0,9995,Hyderabad,Net Banking,Delivered
+ORD1293,2025-08-04,Power Bank,Electronics,5,399.0,1995,Kolkata,Cash on Delivery,Delivered
+ORD1294,2025-06-08,Water Bottle,Home & Kitchen,2,399.0,798,Mumbai,UPI,Delivered
+ORD1295,2025-01-30,Bedsheet,Home & Kitchen,5,2999.0,14995,Jaipur,Cash on Delivery,Returned
+ORD1296,2025-04-23,Lamp,Home & Kitchen,4,999.0,3996,Delhi,Cash on Delivery,Delivered
+ORD1297,2025-11-09,Power Bank,Electronics,3,2499.0,7497,Lucknow,UPI,Cancelled
+ORD1298,2025-02-16,Cookware Set,Home & Kitchen,3,799.0,2397,Kanpur,UPI,Delivered
+ORD1299,2025-03-02,Excel Handbook,Books,1,499.0,499,Mumbai,Net Banking,Returned
+ORD1300,2025-12-31,Perfume,Beauty,1,2499.0,2499,Mumbai,Credit Card,Delivered
+ORD1301,2025-12-15,Data Analytics,Books,3,599.0,1797,Bengaluru,UPI,Delivered
+ORD1302,2025-03-31,Kurta,Clothing,4,799.0,3196,Kanpur,Credit Card,Delivered
+ORD1303,2025-10-24,Python Basics,Books,4,799.0,3196,Hyderabad,Cash on Delivery,Delivered
+ORD1304,2025-12-30,Cookware Set,Home & Kitchen,5,1299.0,6495,Patna,Cash on Delivery,Delivered
+ORD1305,2025-04-16,Jacket,Clothing,2,799.0,1598,Patna,Cash on Delivery,Delivered
+ORD1306,2025-12-04,Power Bank,Electronics,3,499.0,1497,Hyderabad,Net Banking,Cancelled
+ORD1307,2025-03-11,Mixer Grinder,Home & Kitchen,3,999.0,2997,Delhi,Debit Card,Cancelled
+ORD1308,2025-05-22,Excel Handbook,Books,2,1999.0,3998,Kolkata,Net Banking,Delivered
+ORD1309,2025-11-01,Shoes,Clothing,2,599.0,1198,Hyderabad,Net Banking,Delivered
+ORD1310,2025-06-10,Mixer Grinder,Home & Kitchen,5,1599.0,7995,Bengaluru,Credit Card,Delivered
+ORD1311,2025-03-02,Wireless Mouse,Electronics,1,1299.0,1299,Kolkata,Debit Card,Delivered
+ORD1312,2025-07-17,Wireless Mouse,Electronics,1,299.0,299,Kolkata,Net Banking,Delivered
+ORD1313,2025-04-08,Wireless Mouse,Electronics,2,1999.0,3998,Mumbai,Net Banking,Delivered
+ORD1314,2025-05-18,Sunscreen,Beauty,4,2499.0,9996,Mumbai,UPI,Returned
+ORD1315,2025-03-09,Smart Watch,Electronics,4,1999.0,7996,Patna,Net Banking,Delivered
+ORD1316,2025-06-17,Cookware Set,Home & Kitchen,4,2499.0,9996,Kolkata,UPI,Returned
+ORD1317,2025-02-13,Wireless Mouse,Electronics,3,1299.0,3897,Bengaluru,Debit Card,Delivered
+ORD1318,2025-06-27,Power Bank,Electronics,1,2499.0,2499,Jaipur,Debit Card,Delivered
+ORD1319,2025-10-24,Power Bank,Electronics,2,1299.0,2598,Jaipur,UPI,Delivered
+ORD1320,2025-09-25,Jeans,Clothing,2,2999.0,5998,Mumbai,Net Banking,Delivered
+ORD1321,2025-08-08,Data Analytics,Books,3,,3897,Pune,Net Banking,Delivered
+ORD1322,2025-09-03,Moisturizer,Beauty,5,499.0,2495,Hyderabad,Cash on Delivery,Delivered
+ORD1323,2025-01-21,Face Wash,Beauty,5,999.0,4995,Delhi,Cash on Delivery,Delivered
+ORD1324,2025-05-08,Data Analytics,Books,3,999.0,2997,Hyderabad,Debit Card,Delivered
+ORD1325,2025-06-03,Mixer Grinder,Home & Kitchen,4,299.0,1196,Jaipur,Debit Card,Delivered
+ORD1326,2025-05-14,Smart Watch,Electronics,1,499.0,499,Hyderabad,Debit Card,Delivered
+ORD1327,2025-08-01,Novel,Books,4,1599.0,6396,Patna,Debit Card,Delivered
+ORD1328,2025-09-05,Data Analytics,Books,5,2999.0,14995,Lucknow,Net Banking,Delivered
+ORD1329,2025-12-04,Jeans,Clothing,1,399.0,399,Hyderabad,UPI,Delivered
+ORD1330,2025-10-16,Moisturizer,Beauty,3,399.0,1197,Delhi,Credit Card,Delivered
+ORD1331,2025-05-04,Jacket,Clothing,1,499.0,499,Kanpur,Debit Card,Returned
+ORD1332,2025-11-09,Mixer Grinder,Home & Kitchen,5,399.0,1995,Bengaluru,Cash on Delivery,Delivered
+ORD1333,2025-11-29,Python Basics,Books,3,2999.0,8997,Mumbai,UPI,Cancelled
+ORD1334,2025-12-20,SQL Guide,Books,3,2499.0,7497,Patna,Cash on Delivery,Delivered
+ORD1335,2025-03-25,Shoes,Clothing,3,2499.0,7497,Pune,Credit Card,Delivered
+ORD1336,2025-10-02,Python Basics,Books,3,399.0,1197,Bengaluru,Net Banking,Delivered
+ORD1337,2025-05-01,Python Basics,Books,3,2999.0,8997,Bengaluru,Net Banking,Delivered
+ORD1338,2025-11-04,Mixer Grinder,Home & Kitchen,1,199.0,199,Jaipur,Debit Card,Delivered
+ORD1339,2025-03-09,Wireless Mouse,Electronics,4,2499.0,9996,Delhi,UPI,Delivered
+ORD1340,2025-06-07,T-Shirt,Clothing,5,199.0,995,Delhi,Net Banking,Delivered
+ORD1341,2025-06-21,Lamp,Home & Kitchen,4,599.0,2396,Hyderabad,Net Banking,Delivered
+ORD1342,2025-08-04,Headphones,Electronics,1,299.0,299,Pune,Net Banking,Returned
+ORD1343,2025-05-27,Cookware Set,Home & Kitchen,4,1599.0,6396,Patna,Net Banking,Cancelled
+ORD1344,2025-05-12,Cookware Set,Home & Kitchen,1,399.0,399,Bengaluru,Cash on Delivery,Delivered
+ORD1345,2025-06-11,Jacket,Clothing,2,1299.0,2598,Hyderabad,UPI,Delivered
+ORD1346,2025-03-02,T-Shirt,Clothing,2,199.0,398,Kolkata,Debit Card,Delivered
+ORD1347,2025-04-03,Power Bank,Electronics,2,199.0,398,Mumbai,Debit Card,Delivered
+ORD1348,2025-02-18,Jacket,Clothing,1,799.0,799,Pune,Debit Card,Delivered
+ORD1349,2025-12-07,Face Wash,Beauty,2,999.0,1998,Kolkata,Debit Card,Delivered
+ORD1350,2025-02-06,Wireless Mouse,Electronics,1,1299.0,1299,Lucknow,Net Banking,Delivered
+ORD1351,2025-05-27,T-Shirt,Clothing,5,2499.0,12495,Lucknow,Cash on Delivery,Delivered
+ORD1352,2025-08-28,Perfume,Beauty,5,2999.0,14995,Kolkata,Cash on Delivery,Delivered
+ORD1353,2025-06-07,Face Wash,Beauty,3,999.0,2997,Kanpur,UPI,Delivered
+ORD1354,2025-11-20,Water Bottle,Home & Kitchen,2,299.0,598,Bengaluru,Credit Card,Delivered
+ORD1355,2025-08-13,Power Bank,Electronics,4,199.0,796,Mumbai,UPI,Delivered
+ORD1356,2025-11-03,Excel Handbook,Books,1,1999.0,1999,Kolkata,Credit Card,Delivered
+ORD1357,2025-01-28,Wireless Mouse,Electronics,1,999.0,999,Patna,Debit Card,Delivered
+ORD1358,2025-09-15,Perfume,Beauty,3,1299.0,3897,Mumbai,Debit Card,Delivered
+ORD1359,2025-08-01,Kurta,Clothing,2,599.0,1198,Hyderabad,UPI,Delivered
+ORD1360,2025-04-09,Smart Watch,Electronics,3,299.0,897,Hyderabad,Net Banking,Delivered
+ORD1361,2025-10-15,Novel,Books,4,299.0,1196,Hyderabad,Debit Card,Delivered
+ORD1362,2025-04-28,Water Bottle,Home & Kitchen,3,1599.0,4797,Lucknow,Credit Card,Delivered
+ORD1363,2025-02-25,Smart Watch,Electronics,4,599.0,2396,Bengaluru,Debit Card,Delivered
+ORD1364,2025-05-06,Power Bank,Electronics,2,2999.0,5998,Lucknow,Net Banking,Delivered
+ORD1365,2025-11-17,Cookware Set,Home & Kitchen,4,799.0,3196,Lucknow,Net Banking,Delivered
+ORD1366,2025-02-14,SQL Guide,Books,3,2499.0,7497,Patna,Debit Card,Delivered
+ORD1367,2025-09-19,Jeans,Clothing,3,299.0,897,Jaipur,Credit Card,Delivered
+ORD1368,2025-05-04,Excel Handbook,Books,5,1999.0,9995,Kanpur,Cash on Delivery,Delivered
+ORD1369,2025-05-06,Python Basics,Books,1,2499.0,2499,Patna,Cash on Delivery,Delivered
+ORD1370,2025-12-31,Python Basics,Books,1,299.0,299,Kanpur,Debit Card,Delivered
+ORD1371,2025-09-07,Jeans,Clothing,5,399.0,1995,Jaipur,Cash on Delivery,Delivered
+ORD1372,2025-04-02,Sunscreen,Beauty,3,199.0,597,Mumbai,Net Banking,Delivered
+ORD1373,2025-09-30,Bedsheet,Home & Kitchen,4,399.0,1596,Delhi,UPI,Delivered
+ORD1374,2025-12-07,Moisturizer,Beauty,5,999.0,4995,Jaipur,UPI,Delivered
+ORD1375,2025-12-20,Moisturizer,Beauty,3,599.0,1797,Patna,Net Banking,Delivered
+ORD1376,2025-07-03,Sunscreen,Beauty,5,199.0,995,Kolkata,Cash on Delivery,Delivered
+ORD1377,2025-10-31,SQL Guide,Books,3,1999.0,5997,Bengaluru,Credit Card,Delivered
+ORD1378,2025-07-22,Shoes,Clothing,1,1299.0,1299,Mumbai,Credit Card,Cancelled
+ORD1379,2025-04-02,Perfume,Beauty,3,299.0,897,Bengaluru,Net Banking,Delivered
+ORD1380,2025-12-03,T-Shirt,Clothing,4,199.0,796,Pune,Debit Card,Delivered
+ORD1381,2025-01-13,Shoes,Clothing,3,599.0,1797,Kanpur,Credit Card,Returned
+ORD1382,2025-02-23,Kurta,Clothing,3,399.0,1197,Jaipur,Cash on Delivery,Delivered
+ORD1383,2025-01-19,Moisturizer,Beauty,1,399.0,399,Kolkata,UPI,Delivered
+ORD1384,2025-01-25,Headphones,Electronics,1,499.0,499,Jaipur,Net Banking,Delivered
+ORD1385,2025-05-07,Perfume,Beauty,4,1599.0,6396,Mumbai,Credit Card,Cancelled
+ORD1386,2025-12-24,Wireless Mouse,Electronics,2,499.0,998,Pune,Debit Card,Delivered
+ORD1387,2025-02-14,Lamp,Home & Kitchen,5,299.0,1495,Patna,Credit Card,Returned
+ORD1388,2025-05-24,Keyboard,Electronics,2,2999.0,5998,Delhi,Credit Card,Delivered
+ORD1389,2025-08-03,Sunscreen,Beauty,2,999.0,1998,Kanpur,Debit Card,Cancelled
+ORD1390,2025-08-21,Smart Watch,Electronics,1,199.0,199,Jaipur,Debit Card,Delivered
+ORD1391,2025-01-31,T-Shirt,Clothing,1,799.0,799,Kanpur,Credit Card,Cancelled
+ORD1392,2025-01-14,Cookware Set,Home & Kitchen,4,299.0,1196,Bengaluru,Net Banking,Delivered
+ORD1393,2025-09-21,Sunscreen,Beauty,5,2499.0,12495,Kanpur,Credit Card,Delivered
+ORD1394,2025-07-23,Keyboard,Electronics,3,1599.0,4797,Hyderabad,UPI,Delivered
+ORD1395,2025-10-21,Water Bottle,Home & Kitchen,2,799.0,1598,Pune,Credit Card,Cancelled
+ORD1396,2025-11-16,Kurta,Clothing,4,1599.0,6396,Hyderabad,UPI,Delivered
+ORD1397,2025-04-10,Wireless Mouse,Electronics,3,299.0,897,Mumbai,Net Banking,Cancelled
+ORD1398,2025-07-05,Jacket,Clothing,3,599.0,1797,Lucknow,Cash on Delivery,Delivered
+ORD1399,2025-08-23,Water Bottle,Home & Kitchen,5,599.0,2995,Lucknow,Cash on Delivery,Delivered
+ORD1400,2025-01-21,Power Bank,Electronics,1,1599.0,1599,Mumbai,Cash on Delivery,Delivered
+ORD1401,2025-10-31,Python Basics,Books,5,799.0,3995,Hyderabad,Debit Card,Delivered
+ORD1402,2025-12-27,Jeans,Clothing,3,2999.0,8997,Hyderabad,Net Banking,Delivered
+ORD1403,2025-01-16,Kurta,Clothing,4,299.0,1196,Patna,Debit Card,Delivered
+ORD1404,2025-06-22,Face Wash,Beauty,4,999.0,3996,Hyderabad,Cash on Delivery,Delivered
+ORD1405,2025-05-29,Sunscreen,Beauty,4,2999.0,11996,Patna,UPI,Delivered
+ORD1406,2025-01-13,Novel,Books,3,399.0,1197,Patna,Credit Card,Delivered
+ORD1407,2025-04-12,Lamp,Home & Kitchen,2,599.0,1198,Patna,UPI,Delivered
+ORD1408,2025-04-21,Keyboard,Electronics,3,1599.0,4797,Patna,Cash on Delivery,Delivered
+ORD1409,2025-07-07,Headphones,Electronics,1,499.0,499,Lucknow,Cash on Delivery,Delivered
+ORD1410,2025-10-10,T-Shirt,Clothing,4,1999.0,7996,Kolkata,Debit Card,Delivered
+ORD1411,2025-05-14,T-Shirt,Clothing,2,599.0,1198,Jaipur,UPI,Delivered
+ORD1412,2025-05-06,Shampoo,Beauty,4,1599.0,6396,Jaipur,Cash on Delivery,Delivered
+ORD1413,2025-06-09,Cookware Set,Home & Kitchen,3,1599.0,4797,Lucknow,UPI,Cancelled
+ORD1414,2025-04-14,Kurta,Clothing,3,499.0,1497,Hyderabad,Net Banking,Delivered
+ORD1415,2025-08-06,Power Bank,Electronics,5,2999.0,14995,Pune,UPI,Delivered
+ORD1416,2025-05-23,Power Bank,Electronics,2,2499.0,4998,Patna,UPI,Delivered
+ORD1417,2025-12-28,Keyboard,Electronics,4,999.0,3996,Hyderabad,Credit Card,Cancelled
+ORD1418,2025-12-26,Shoes,Clothing,3,599.0,1797,Lucknow,UPI,Cancelled
+ORD1419,2025-06-23,Novel,Books,1,1599.0,1599,Lucknow,Credit Card,Delivered
+ORD1420,2025-09-05,Power Bank,Electronics,1,2499.0,2499,Delhi,Debit Card,Delivered
+ORD1421,2025-02-15,Perfume,Beauty,2,599.0,1198,Patna,Credit Card,Delivered
+ORD1422,2025-04-03,Lamp,Home & Kitchen,3,799.0,2397,Lucknow,UPI,Delivered
+ORD1423,2025-12-17,Excel Handbook,Books,2,2499.0,4998,Patna,UPI,Delivered
+ORD1424,2025-11-16,Headphones,Electronics,4,1299.0,5196,Hyderabad,Cash on Delivery,Returned
+ORD1425,2025-11-07,T-Shirt,Clothing,2,399.0,798,Delhi,Credit Card,Delivered
+ORD1426,2025-05-05,Power Bank,Electronics,3,2499.0,7497,Jaipur,Credit Card,Cancelled
+ORD1427,2025-12-18,Excel Handbook,Books,2,1299.0,2598,Lucknow,Debit Card,Delivered
+ORD1428,2025-08-30,Bedsheet,Home & Kitchen,4,1299.0,5196,Patna,Cash on Delivery,Delivered
+ORD1429,2025-06-05,Keyboard,Electronics,4,599.0,2396,Jaipur,Credit Card,Delivered
+ORD1430,2025-04-11,Jeans,Clothing,3,799.0,2397,Mumbai,Cash on Delivery,Delivered
+ORD1431,2025-09-05,Water Bottle,Home & Kitchen,4,1599.0,6396,Delhi,Debit Card,Returned
+ORD1432,2025-08-29,T-Shirt,Clothing,5,999.0,4995,Bengaluru,Net Banking,Delivered
+ORD1433,2025-04-01,Headphones,Electronics,1,999.0,999,Lucknow,Credit Card,Delivered
+ORD1434,2025-04-01,Excel Handbook,Books,4,599.0,2396,Lucknow,Credit Card,Delivered
+ORD1435,2025-04-26,Data Analytics,Books,5,499.0,2495,Hyderabad,UPI,Delivered
+ORD1436,2025-12-20,Wireless Mouse,Electronics,1,799.0,799,Hyderabad,Net Banking,Delivered
+ORD1437,2025-04-09,Shoes,Clothing,3,599.0,1797,Mumbai,Debit Card,Delivered
+ORD1438,2025-05-12,Keyboard,Electronics,5,599.0,2995,Bengaluru,Credit Card,Delivered
+ORD1439,2025-04-22,Smart Watch,Electronics,1,399.0,399,Hyderabad,Debit Card,Delivered
+ORD1440,2025-07-14,Headphones,Electronics,5,199.0,995,Pune,Net Banking,Delivered
+ORD1441,2025-11-19,Perfume,Beauty,2,499.0,998,Lucknow,Net Banking,Delivered
+ORD1442,2025-11-14,Kurta,Clothing,5,599.0,2995,Hyderabad,Cash on Delivery,Delivered
+ORD1443,2025-06-17,Lamp,Home & Kitchen,1,1999.0,1999,Patna,Net Banking,Delivered
+ORD1444,2025-10-30,Shoes,Clothing,3,799.0,2397,Patna,Debit Card,Delivered
+ORD1445,2025-11-10,Mixer Grinder,Home & Kitchen,5,999.0,4995,Jaipur,UPI,Delivered
+ORD1446,2025-02-16,Shoes,Clothing,1,2499.0,2499,Kanpur,Net Banking,Delivered
+ORD1447,2025-10-14,Mixer Grinder,Home & Kitchen,3,999.0,2997,Delhi,UPI,Delivered
+ORD1448,2025-11-20,Jeans,Clothing,1,199.0,199,Hyderabad,Debit Card,Cancelled
+ORD1449,2025-02-20,Face Wash,Beauty,1,1599.0,1599,Hyderabad,Credit Card,Delivered
+ORD1450,2025-06-16,Bedsheet,Home & Kitchen,1,999.0,999,Hyderabad,UPI,Delivered
+ORD1451,2025-05-21,Wireless Mouse,Electronics,5,1599.0,7995,Bengaluru,Cash on Delivery,Delivered
+ORD1452,2025-06-24,Wireless Mouse,Electronics,1,2999.0,2999,Lucknow,UPI,Delivered
+ORD1453,2025-12-05,Jacket,Clothing,4,299.0,1196,Mumbai,Credit Card,Delivered
+ORD1454,2025-08-04,Water Bottle,Home & Kitchen,5,999.0,4995,Mumbai,UPI,Delivered
+ORD1455,2025-10-10,Bedsheet,Home & Kitchen,5,199.0,995,Pune,Net Banking,Delivered
+ORD1456,2025-03-21,SQL Guide,Books,3,2999.0,8997,Kolkata,UPI,Delivered
+ORD1457,2025-01-02,Power Bank,Electronics,4,999.0,3996,Mumbai,UPI,Delivered
+ORD1458,2025-03-24,Moisturizer,Beauty,2,999.0,1998,Bengaluru,Cash on Delivery,Delivered
+ORD1459,2025-10-10,Power Bank,Electronics,5,2499.0,12495,Patna,UPI,Delivered
+ORD1460,2025-02-28,Jacket,Clothing,5,799.0,3995,Delhi,UPI,Delivered
+ORD1461,2025-02-16,Lamp,Home & Kitchen,3,299.0,897,Lucknow,Net Banking,Delivered
+ORD1462,2025-01-29,Moisturizer,Beauty,5,1299.0,6495,Kolkata,UPI,Delivered
+ORD1463,2025-01-17,Data Analytics,Books,5,1999.0,9995,Kolkata,Net Banking,Delivered
+ORD1464,2025-08-07,Python Basics,Books,5,299.0,1495,Kanpur,Debit Card,Delivered
+ORD1465,2025-07-27,Water Bottle,Home & Kitchen,1,399.0,399,Pune,Credit Card,Delivered
+ORD1466,2025-10-22,Water Bottle,Home & Kitchen,3,999.0,2997,Patna,Cash on Delivery,Delivered
+ORD1467,2025-03-25,Jacket,Clothing,4,399.0,1596,Delhi,Net Banking,Delivered
+ORD1468,2025-03-14,Headphones,Electronics,3,1999.0,5997,Patna,UPI,Delivered
+ORD1469,2025-03-06,Bedsheet,Home & Kitchen,4,299.0,1196,Hyderabad,Credit Card,Delivered
+ORD1470,2025-09-05,Bedsheet,Home & Kitchen,3,599.0,1797,Delhi,UPI,Delivered
+ORD1471,2025-01-07,Wireless Mouse,Electronics,1,499.0,499,Bengaluru,Debit Card,Delivered
+ORD1472,2025-10-15,Novel,Books,1,1999.0,1999,Patna,UPI,Delivered
+ORD1473,2025-09-01,Shoes,Clothing,2,399.0,798,Hyderabad,Cash on Delivery,Delivered
+ORD1474,2025-03-14,Novel,Books,5,2499.0,12495,Mumbai,Cash on Delivery,Delivered
+ORD1475,2025-07-31,Mixer Grinder,Home & Kitchen,1,1999.0,1999,Kanpur,UPI,Delivered
+ORD1476,2025-03-10,Sunscreen,Beauty,1,1599.0,1599,Delhi,Debit Card,Delivered
+ORD1477,2025-11-27,Shoes,Clothing,2,199.0,398,Kanpur,Credit Card,Delivered
+ORD1478,2025-11-15,SQL Guide,Books,4,2499.0,9996,Mumbai,Credit Card,Delivered
+ORD1479,2025-07-28,Bedsheet,Home & Kitchen,3,1999.0,5997,Patna,Debit Card,Cancelled
+ORD1480,2025-12-19,Mixer Grinder,Home & Kitchen,4,2999.0,11996,Hyderabad,Credit Card,Cancelled
+ORD1481,2025-12-29,Perfume,Beauty,2,1999.0,3998,Patna,Credit Card,Delivered
+ORD1482,2025-02-06,Jeans,Clothing,4,2499.0,9996,Delhi,Credit Card,Delivered
+ORD1483,2025-07-24,Bedsheet,Home & Kitchen,2,1599.0,3198,Kanpur,Net Banking,Delivered
+ORD1484,2025-11-07,Jacket,Clothing,4,199.0,796,Patna,Credit Card,Delivered
+ORD1485,2025-07-21,Kurta,Clothing,5,599.0,2995,Delhi,Debit Card,Cancelled
+ORD1486,2025-03-10,Sunscreen,Beauty,3,399.0,1197,Pune,Credit Card,Delivered
+ORD1487,2025-02-21,Lamp,Home & Kitchen,5,1999.0,9995,Kanpur,Net Banking,Delivered
+ORD1488,2025-11-10,Jeans,Clothing,1,1999.0,1999,Lucknow,UPI,Cancelled
+ORD1489,2025-02-08,Wireless Mouse,Electronics,3,399.0,1197,Patna,Net Banking,Delivered
+ORD1490,2025-11-09,Mixer Grinder,Home & Kitchen,4,999.0,3996,Hyderabad,Net Banking,Delivered
+ORD1491,2025-02-14,Kurta,Clothing,4,999.0,3996,Pune,Net Banking,Delivered
+ORD1492,2025-09-03,Sunscreen,Beauty,2,799.0,1598,Lucknow,Debit Card,Delivered
+ORD1493,2025-04-25,Moisturizer,Beauty,2,1999.0,3998,Hyderabad,Credit Card,Delivered
+ORD1494,2025-03-13,Bedsheet,Home & Kitchen,4,1299.0,5196,Hyderabad,UPI,Returned
+ORD1495,2025-06-24,Shoes,Clothing,3,1999.0,5997,Delhi,Credit Card,Delivered
+ORD1496,2025-09-02,T-Shirt,Clothing,2,199.0,398,Kanpur,Credit Card,Delivered
+ORD1497,2025-11-01,Lamp,Home & Kitchen,5,1999.0,9995,Kolkata,UPI,Delivered
+ORD1498,2025-06-20,Python Basics,Books,1,199.0,199,Mumbai,Net Banking,Delivered
+ORD1499,2025-11-06,Water Bottle,Home & Kitchen,4,1599.0,6396,Pune,UPI,Delivered
+ORD1500,2025-04-28,T-Shirt,Clothing,3,2999.0,8997,Mumbai,Debit Card,Delivered
+ORD1501,2025-06-30,Excel Handbook,Books,3,2499.0,7497,Hyderabad,Credit Card,Delivered
+ORD1502,2025-12-26,Data Analytics,Books,4,1599.0,6396,,UPI,Returned
+ORD1503,2025-12-01,Data Analytics,Books,2,799.0,1598,Kolkata,Net Banking,Delivered
+ORD1504,2025-03-03,Shoes,Clothing,3,999.0,2997,Bengaluru,Debit Card,Delivered
+ORD1505,2025-03-03,Bedsheet,Home & Kitchen,3,2499.0,7497,Hyderabad,Cash on Delivery,Delivered
+ORD1506,2025-07-26,Water Bottle,Home & Kitchen,5,1299.0,6495,Bengaluru,UPI,Delivered
+ORD1507,2025-11-10,Lamp,Home & Kitchen,5,999.0,4995,Mumbai,Net Banking,Delivered
+ORD1508,2025-03-12,Power Bank,Electronics,5,2499.0,12495,Patna,Net Banking,Delivered
+ORD1509,2025-10-19,Headphones,Electronics,5,1999.0,9995,Jaipur,Credit Card,Delivered
+ORD1510,2025-02-23,Kurta,Clothing,5,2499.0,12495,Pune,Debit Card,Delivered
+ORD1511,2025-04-04,Smart Watch,Electronics,3,299.0,897,Kolkata,Cash on Delivery,Delivered
+ORD1512,2025-06-27,Face Wash,Beauty,2,299.0,598,Kolkata,Credit Card,Delivered
+ORD1513,2025-06-15,Python Basics,Books,1,399.0,399,Lucknow,Net Banking,Delivered
+ORD1514,2025-12-22,Perfume,Beauty,2,2499.0,4998,Kolkata,Net Banking,Delivered
+ORD1515,2025-12-23,Sunscreen,Beauty,4,1999.0,7996,Lucknow,Cash on Delivery,Delivered
+ORD1516,2025-04-06,Smart Watch,Electronics,5,599.0,2995,Jaipur,Cash on Delivery,Delivered
+ORD1517,2025-07-06,Keyboard,Electronics,1,1299.0,1299,Kanpur,Net Banking,Delivered
+ORD1518,2025-07-01,Shampoo,Beauty,3,199.0,597,Patna,Debit Card,Delivered
+ORD1519,2025-03-02,SQL Guide,Books,5,2499.0,12495,Mumbai,Net Banking,Delivered
+ORD1520,2025-07-06,Shoes,Clothing,4,2499.0,9996,Patna,Debit Card,Delivered
+ORD1521,2025-03-27,Power Bank,Electronics,5,399.0,1995,Pune,Credit Card,Delivered
+ORD1522,2025-12-21,Sunscreen,Beauty,3,1999.0,5997,Jaipur,Net Banking,Cancelled
+ORD1523,2025-03-02,Shoes,Clothing,1,499.0,499,Mumbai,Debit Card,Delivered
+ORD1524,2025-10-03,Lamp,Home & Kitchen,3,1599.0,4797,Kanpur,Debit Card,Delivered
+ORD1525,2025-02-20,Novel,Books,5,2499.0,12495,Delhi,Cash on Delivery,Delivered
+ORD1526,2025-01-14,Data Analytics,Books,4,799.0,3196,Delhi,Debit Card,Delivered
+ORD1527,2025-05-13,Water Bottle,Home & Kitchen,3,599.0,1797,Hyderabad,UPI,Delivered
+ORD1528,2025-09-17,Headphones,Electronics,1,999.0,999,Pune,Cash on Delivery,Delivered
+ORD1529,2025-04-22,Keyboard,Electronics,1,299.0,299,Pune,Cash on Delivery,Delivered
+ORD1530,2025-03-31,SQL Guide,Books,4,1299.0,5196,Delhi,Net Banking,Delivered
+ORD1531,2025-01-26,Shampoo,Beauty,4,799.0,3196,Pune,Debit Card,Delivered
+ORD1532,2025-05-08,Smart Watch,Electronics,2,199.0,398,Kanpur,Debit Card,Delivered
+ORD1533,2025-06-04,Smart Watch,Electronics,3,1299.0,3897,Pune,UPI,Delivered
+ORD1534,2025-08-27,Novel,Books,5,1999.0,9995,Hyderabad,Net Banking,Delivered
+ORD1535,2025-11-05,Power Bank,Electronics,4,999.0,3996,Lucknow,UPI,Returned
+ORD1536,2025-04-08,Excel Handbook,Books,3,2499.0,7497,Kolkata,Credit Card,Delivered
+ORD1537,2025-09-28,Jeans,Clothing,2,499.0,998,Mumbai,Net Banking,Delivered
+ORD1538,2025-04-03,Sunscreen,Beauty,3,1299.0,3897,Kolkata,Cash on Delivery,Delivered
+ORD1539,2025-04-11,Kurta,Clothing,5,499.0,2495,Bengaluru,Credit Card,Delivered
+ORD1540,2025-10-29,Jeans,Clothing,3,2999.0,8997,Jaipur,Credit Card,Delivered
+ORD1541,2025-12-09,Bedsheet,Home & Kitchen,4,2999.0,11996,Kanpur,Credit Card,Delivered
+ORD1542,2025-08-14,Shampoo,Beauty,5,1299.0,6495,Hyderabad,Credit Card,Delivered
+ORD1543,2025-06-16,Mixer Grinder,Home & Kitchen,2,999.0,1998,Hyderabad,Cash on Delivery,Delivered
+ORD1544,2025-11-28,Smart Watch,Electronics,2,1599.0,3198,Mumbai,Cash on Delivery,Delivered
+ORD1545,2025-10-22,Shoes,Clothing,2,999.0,1998,Hyderabad,Net Banking,Delivered
+ORD1546,2025-03-18,Python Basics,Books,5,799.0,3995,Kolkata,Cash on Delivery,Delivered
+ORD1547,2025-07-10,Python Basics,Books,5,2499.0,12495,Jaipur,Debit Card,Delivered
+ORD1548,2025-04-06,Smart Watch,Electronics,2,799.0,1598,Pune,UPI,Cancelled
+ORD1549,2025-09-13,Moisturizer,Beauty,2,399.0,798,Lucknow,Debit Card,Delivered
+ORD1550,2025-05-07,Perfume,Beauty,4,1599.0,6396,Jaipur,Credit Card,Delivered
+ORD1551,2025-04-24,Cookware Set,Home & Kitchen,5,1999.0,9995,Bengaluru,Net Banking,Delivered
+ORD1552,2025-09-30,Power Bank,Electronics,1,199.0,199,Pune,Credit Card,Delivered
+ORD1553,2025-09-26,SQL Guide,Books,2,2499.0,4998,Lucknow,Cash on Delivery,Delivered
+ORD1554,2025-10-13,Shampoo,Beauty,2,199.0,398,Delhi,Net Banking,Returned
+ORD1555,2025-04-04,Shampoo,Beauty,5,2499.0,12495,Kanpur,UPI,Delivered
+ORD1556,2025-07-21,Cookware Set,Home & Kitchen,1,499.0,499,Jaipur,Cash on Delivery,Delivered
+ORD1557,2025-07-01,T-Shirt,Clothing,4,1599.0,6396,Mumbai,Debit Card,Returned
+ORD1558,2025-08-25,T-Shirt,Clothing,4,199.0,796,Hyderabad,Debit Card,Delivered
+ORD1559,2025-02-11,Wireless Mouse,Electronics,3,1299.0,3897,Kanpur,Debit Card,Delivered
+ORD1560,2025-12-07,Mixer Grinder,Home & Kitchen,2,599.0,1198,Pune,Credit Card,Delivered
+ORD1561,2025-07-19,Kurta,Clothing,3,799.0,2397,Mumbai,Debit Card,Delivered
+ORD1562,2025-03-04,T-Shirt,Clothing,5,399.0,1995,Kanpur,Cash on Delivery,Delivered
+ORD1563,2025-02-07,Bedsheet,Home & Kitchen,4,299.0,1196,Mumbai,Cash on Delivery,Cancelled
+ORD1564,2025-06-13,Shampoo,Beauty,1,2499.0,2499,Bengaluru,Credit Card,Returned
+ORD1565,2025-07-07,Face Wash,Beauty,4,999.0,3996,Kolkata,Cash on Delivery,Returned
+ORD1566,2025-07-29,Shoes,Clothing,4,199.0,796,Lucknow,Cash on Delivery,Returned
+ORD1567,2025-05-17,Keyboard,Electronics,4,799.0,3196,Pune,Cash on Delivery,Delivered
+ORD1568,2025-03-08,Kurta,Clothing,1,299.0,299,Patna,Credit Card,Delivered
+ORD1569,2025-11-19,Novel,Books,2,399.0,798,Mumbai,Credit Card,Delivered
+ORD1570,2025-04-15,Python Basics,Books,3,2999.0,8997,Kolkata,Credit Card,Delivered
+ORD1571,2025-05-12,Data Analytics,Books,4,2999.0,11996,Kanpur,UPI,Delivered
+ORD1572,2025-05-29,Jeans,Clothing,3,1999.0,5997,Lucknow,Cash on Delivery,Delivered
+ORD1573,2025-10-21,Smart Watch,Electronics,1,499.0,499,Kolkata,Credit Card,Delivered
+ORD1574,2025-03-11,Wireless Mouse,Electronics,5,1299.0,6495,Kanpur,Cash on Delivery,Cancelled
+ORD1575,2025-08-02,Lamp,Home & Kitchen,4,399.0,1596,Mumbai,Credit Card,Delivered
+ORD1576,2025-07-22,Cookware Set,Home & Kitchen,1,1299.0,1299,Jaipur,Credit Card,Delivered
+ORD1577,2025-12-15,Lamp,Home & Kitchen,3,799.0,2397,Delhi,UPI,Delivered
+ORD1578,2025-04-18,Bedsheet,Home & Kitchen,3,2999.0,8997,Kolkata,Net Banking,Delivered
+ORD1579,2025-08-08,Lamp,Home & Kitchen,5,799.0,3995,Hyderabad,Credit Card,Returned
+ORD1580,2025-03-17,Jeans,Clothing,4,1599.0,6396,Patna,Net Banking,Delivered
+ORD1581,2025-07-01,Mixer Grinder,Home & Kitchen,1,1999.0,1999,Lucknow,Debit Card,Cancelled
+ORD1582,2025-03-31,T-Shirt,Clothing,1,799.0,799,Patna,UPI,Delivered
+ORD1583,2025-05-23,Kurta,Clothing,3,1299.0,3897,Lucknow,Net Banking,Delivered
+ORD1584,2025-02-27,Power Bank,Electronics,5,799.0,3995,Hyderabad,Credit Card,Delivered
+ORD1585,2025-07-17,Smart Watch,Electronics,2,499.0,998,Delhi,Credit Card,Delivered
+ORD1586,2025-02-13,T-Shirt,Clothing,5,999.0,4995,Mumbai,Debit Card,Delivered
+ORD1587,2025-04-10,Headphones,Electronics,1,399.0,399,Kolkata,Cash on Delivery,Delivered
+ORD1588,2025-11-23,Perfume,Beauty,5,199.0,995,Lucknow,Debit Card,Delivered
+ORD1589,2025-08-27,Kurta,Clothing,2,599.0,1198,Pune,Debit Card,Delivered
+ORD1590,2025-10-11,Power Bank,Electronics,5,1999.0,9995,Delhi,Debit Card,Delivered
+ORD1591,2025-02-14,Headphones,Electronics,1,999.0,999,Kanpur,Cash on Delivery,Delivered
+ORD1592,2025-10-13,Data Analytics,Books,5,1599.0,7995,Delhi,Credit Card,Delivered
+ORD1593,2025-06-20,Lamp,Home & Kitchen,4,299.0,1196,Kanpur,Net Banking,Cancelled
+ORD1594,2025-01-04,Keyboard,Electronics,5,2999.0,14995,Patna,Credit Card,Delivered
+ORD1595,2025-07-21,Shampoo,Beauty,1,599.0,599,Pune,Debit Card,Delivered
+ORD1596,2025-04-06,Water Bottle,Home & Kitchen,3,2499.0,7497,Bengaluru,UPI,Returned
+ORD1597,2025-07-12,Perfume,Beauty,3,799.0,2397,Kanpur,Debit Card,Delivered
+ORD1598,2025-11-12,Jeans,Clothing,3,1599.0,4797,Lucknow,Credit Card,Delivered
+ORD1599,2025-07-21,Wireless Mouse,Electronics,1,999.0,999,Jaipur,Cash on Delivery,Delivered
+ORD1600,2025-08-25,Mixer Grinder,Home & Kitchen,4,299.0,1196,Hyderabad,Credit Card,Delivered
+ORD1601,2025-05-07,Python Basics,Books,2,999.0,1998,Mumbai,Cash on Delivery,Delivered
+ORD1602,2025-01-11,Jeans,Clothing,3,2499.0,7497,Patna,Net Banking,Delivered
+ORD1603,2025-05-01,T-Shirt,Clothing,2,2999.0,5998,Patna,Debit Card,Delivered
+ORD1604,2025-07-06,Wireless Mouse,Electronics,3,299.0,897,Patna,UPI,Delivered
+ORD1605,2025-11-29,Shampoo,Beauty,4,2999.0,11996,Patna,Credit Card,Delivered
+ORD1606,2025-09-20,Headphones,Electronics,3,1299.0,3897,Kanpur,Cash on Delivery,Delivered
+ORD1607,2025-10-19,Shoes,Clothing,1,199.0,199,Jaipur,Credit Card,Delivered
+ORD1608,2025-04-11,Power Bank,Electronics,5,2999.0,14995,Kolkata,Net Banking,Delivered
+ORD1609,2025-08-16,Excel Handbook,Books,5,399.0,1995,Bengaluru,Debit Card,Delivered
+ORD1610,2025-11-07,Smart Watch,Electronics,5,2499.0,12495,Bengaluru,UPI,Delivered
+ORD1611,2025-08-12,Jacket,Clothing,2,799.0,1598,Jaipur,Cash on Delivery,Delivered
+ORD1612,2025-11-14,Bedsheet,Home & Kitchen,2,2499.0,4998,Bengaluru,Cash on Delivery,Returned
+ORD1613,2025-02-07,Novel,Books,1,999.0,999,Hyderabad,Cash on Delivery,Delivered
+ORD1614,2025-01-05,Cookware Set,Home & Kitchen,2,299.0,598,Jaipur,Credit Card,Delivered
+ORD1615,2025-05-17,Power Bank,Electronics,2,1999.0,3998,Kanpur,Cash on Delivery,Delivered
+ORD1616,2025-07-08,SQL Guide,Books,1,599.0,599,Jaipur,Credit Card,Delivered
+ORD1617,2025-11-12,Jeans,Clothing,2,299.0,598,Kanpur,Net Banking,Delivered
+ORD1618,2025-12-07,T-Shirt,Clothing,3,999.0,2997,Kolkata,Credit Card,Delivered
+ORD1619,2025-12-14,T-Shirt,Clothing,1,2499.0,2499,Jaipur,Credit Card,Delivered
+ORD1620,2025-01-19,Shampoo,Beauty,4,2999.0,11996,Pune,Credit Card,Delivered
+ORD1621,2025-07-14,Lamp,Home & Kitchen,3,2999.0,8997,Lucknow,Credit Card,Delivered
+ORD1622,2025-01-30,Shampoo,Beauty,4,799.0,3196,Hyderabad,Net Banking,Delivered
+ORD1623,2025-12-27,Jeans,Clothing,1,1299.0,1299,Jaipur,Net Banking,Delivered
+ORD1624,2025-10-10,Cookware Set,Home & Kitchen,2,2499.0,4998,Delhi,Credit Card,Delivered
+ORD1625,2025-12-12,Cookware Set,Home & Kitchen,1,2999.0,2999,Hyderabad,Credit Card,Delivered
+ORD1626,2025-05-04,Sunscreen,Beauty,2,199.0,398,Patna,Debit Card,Delivered
+ORD1627,2025-04-11,Mixer Grinder,Home & Kitchen,2,2999.0,5998,Kanpur,Net Banking,Delivered
+ORD1628,2025-06-11,Smart Watch,Electronics,2,1299.0,2598,Patna,Cash on Delivery,Cancelled
+ORD1629,2025-08-05,Excel Handbook,Books,4,1299.0,5196,Bengaluru,Cash on Delivery,Delivered
+ORD1630,2025-07-06,SQL Guide,Books,5,2499.0,12495,Jaipur,Debit Card,Cancelled
+ORD1631,2025-05-22,Cookware Set,Home & Kitchen,1,999.0,999,Lucknow,UPI,Delivered
+ORD1632,2025-04-19,Jacket,Clothing,2,599.0,1198,Kanpur,Debit Card,Cancelled
+ORD1633,2025-10-14,Shoes,Clothing,1,599.0,599,Mumbai,Net Banking,Delivered
+ORD1634,2025-10-12,SQL Guide,Books,5,1599.0,7995,Hyderabad,Credit Card,Delivered
+ORD1635,2025-03-13,Cookware Set,Home & Kitchen,3,1599.0,4797,Bengaluru,Cash on Delivery,Delivered
+ORD1636,2025-08-06,Headphones,Electronics,3,799.0,2397,Bengaluru,Debit Card,Delivered
+ORD1637,2025-12-03,Shampoo,Beauty,5,199.0,995,Bengaluru,Net Banking,Delivered
+ORD1638,2025-06-12,Mixer Grinder,Home & Kitchen,3,2999.0,8997,Bengaluru,Net Banking,Delivered
+ORD1639,2025-10-02,Jacket,Clothing,3,799.0,2397,Hyderabad,Cash on Delivery,Delivered
+ORD1640,2025-02-12,Kurta,Clothing,5,799.0,3995,Bengaluru,Credit Card,Delivered
+ORD1641,2025-10-26,Bedsheet,Home & Kitchen,2,999.0,1998,Hyderabad,Cash on Delivery,Delivered
+ORD1642,2025-09-24,Bedsheet,Home & Kitchen,4,999.0,3996,Patna,Credit Card,Delivered
+ORD1643,2025-08-08,Jacket,Clothing,1,1999.0,1999,Pune,Debit Card,Cancelled
+ORD1644,2025-06-03,Headphones,Electronics,5,499.0,2495,Mumbai,Net Banking,Delivered
+ORD1645,2025-04-28,Lamp,Home & Kitchen,1,1599.0,1599,Bengaluru,Cash on Delivery,Delivered
+ORD1646,2025-12-14,T-Shirt,Clothing,2,2499.0,4998,Kanpur,Net Banking,Cancelled
+ORD1647,2025-01-26,Power Bank,Electronics,3,1599.0,4797,Mumbai,UPI,Delivered
+ORD1648,2025-07-27,Bedsheet,Home & Kitchen,4,199.0,796,Bengaluru,Net Banking,Delivered
+ORD1649,2025-04-16,Python Basics,Books,3,799.0,2397,Jaipur,Cash on Delivery,Delivered
+ORD1650,2025-10-05,T-Shirt,Clothing,2,999.0,1998,Lucknow,UPI,Delivered
+ORD1651,2025-08-18,Wireless Mouse,Electronics,5,,1495,Lucknow,UPI,Delivered
+ORD1652,2025-05-12,Power Bank,Electronics,2,499.0,998,Kolkata,Cash on Delivery,Delivered
+ORD1653,2025-01-08,Water Bottle,Home & Kitchen,1,399.0,399,Mumbai,Cash on Delivery,Delivered
+ORD1654,2025-02-01,Bedsheet,Home & Kitchen,3,2499.0,7497,Delhi,Cash on Delivery,Cancelled
+ORD1655,2025-01-31,Shoes,Clothing,3,2499.0,7497,Lucknow,Credit Card,Delivered
+ORD1656,2025-07-22,T-Shirt,Clothing,4,799.0,3196,Bengaluru,Credit Card,Delivered
+ORD1657,2025-12-12,Kurta,Clothing,1,1999.0,1999,Patna,Cash on Delivery,Returned
+ORD1658,2025-04-05,Headphones,Electronics,5,299.0,1495,Hyderabad,Credit Card,Returned
+ORD1659,2025-12-16,Kurta,Clothing,4,799.0,3196,Hyderabad,Net Banking,Delivered
+ORD1660,2025-07-09,Smart Watch,Electronics,1,2499.0,2499,Delhi,Cash on Delivery,Delivered
+ORD1661,2025-05-15,Power Bank,Electronics,2,399.0,798,Patna,Net Banking,Cancelled
+ORD1662,2025-01-11,Novel,Books,3,1999.0,5997,Delhi,Cash on Delivery,Delivered
+ORD1663,2025-05-14,Kurta,Clothing,2,2999.0,5998,Kanpur,UPI,Delivered
+ORD1664,2025-06-28,Headphones,Electronics,4,2999.0,11996,Hyderabad,Credit Card,Delivered
+ORD1665,2025-02-22,Smart Watch,Electronics,5,1999.0,9995,Kolkata,Debit Card,Delivered
+ORD1666,2025-12-05,Lamp,Home & Kitchen,3,399.0,1197,Mumbai,Cash on Delivery,Delivered
+ORD1667,2025-03-08,Kurta,Clothing,5,399.0,1995,Kanpur,Credit Card,Delivered
+ORD1668,2025-02-14,Power Bank,Electronics,3,599.0,1797,Mumbai,UPI,Delivered
+ORD1669,2025-11-23,Lamp,Home & Kitchen,5,1599.0,7995,Patna,Credit Card,Delivered
+ORD1670,2025-01-01,Wireless Mouse,Electronics,5,2999.0,14995,Pune,UPI,Delivered
+ORD1671,2025-07-07,Power Bank,Electronics,1,199.0,199,Hyderabad,Cash on Delivery,Delivered
+ORD1672,2025-01-25,Shoes,Clothing,5,2499.0,12495,Delhi,Debit Card,Delivered
+ORD1673,2025-02-25,Wireless Mouse,Electronics,4,399.0,1596,Hyderabad,Cash on Delivery,Delivered
+ORD1674,2025-11-19,Cookware Set,Home & Kitchen,1,299.0,299,Patna,Net Banking,Returned
+ORD1675,2025-12-04,Wireless Mouse,Electronics,4,799.0,3196,Delhi,Credit Card,Delivered
+ORD1676,2025-04-21,Water Bottle,Home & Kitchen,4,299.0,1196,Mumbai,Debit Card,Delivered
+ORD1677,2025-08-04,Jeans,Clothing,5,2999.0,14995,Mumbai,Debit Card,Delivered
+ORD1678,2025-08-08,SQL Guide,Books,2,2999.0,5998,Lucknow,Debit Card,Delivered
+ORD1679,2025-02-06,Cookware Set,Home & Kitchen,5,199.0,995,Delhi,Debit Card,Delivered
+ORD1680,2025-05-30,Kurta,Clothing,4,799.0,3196,Mumbai,Cash on Delivery,Delivered
+ORD1681,2025-08-20,Novel,Books,5,1999.0,9995,Hyderabad,UPI,Delivered
+ORD1682,2025-12-18,Shoes,Clothing,3,2499.0,7497,Delhi,UPI,Delivered
+ORD1683,2025-03-29,Bedsheet,Home & Kitchen,5,2999.0,14995,Pune,Debit Card,Delivered
+ORD1684,2025-05-14,Jeans,Clothing,4,2499.0,9996,Jaipur,Net Banking,Delivered
+ORD1685,2025-04-22,Kurta,Clothing,2,1299.0,2598,Lucknow,Cash on Delivery,Delivered
+ORD1686,2025-01-28,Kurta,Clothing,4,199.0,796,Hyderabad,Credit Card,Delivered
+ORD1687,2025-03-16,Headphones,Electronics,1,799.0,799,Pune,Debit Card,Delivered
+ORD1688,2025-01-19,Headphones,Electronics,1,1299.0,1299,Lucknow,Cash on Delivery,Delivered
+ORD1689,2025-06-02,Kurta,Clothing,3,199.0,597,Delhi,UPI,Delivered
+ORD1690,2025-07-30,Kurta,Clothing,3,999.0,2997,Patna,Debit Card,Delivered
+ORD1691,2025-12-02,Jeans,Clothing,3,199.0,597,Kanpur,Credit Card,Delivered
+ORD1692,2025-01-21,Kurta,Clothing,5,799.0,3995,Hyderabad,Debit Card,Delivered
+ORD1693,2025-09-01,Keyboard,Electronics,2,1599.0,3198,Pune,Cash on Delivery,Delivered
+ORD1694,2025-06-03,Jacket,Clothing,1,1599.0,1599,Mumbai,UPI,Cancelled
+ORD1695,2025-04-21,Excel Handbook,Books,4,299.0,1196,Bengaluru,Credit Card,Delivered
+ORD1696,2025-03-08,Perfume,Beauty,1,1299.0,1299,Hyderabad,Net Banking,Delivered
+ORD1697,2025-06-13,Smart Watch,Electronics,5,1999.0,9995,Jaipur,Credit Card,Delivered
+ORD1698,2025-05-10,Python Basics,Books,4,999.0,3996,Kanpur,Net Banking,Delivered
+ORD1699,2025-08-11,Data Analytics,Books,3,599.0,1797,Delhi,Cash on Delivery,Delivered
+ORD1700,2025-06-02,T-Shirt,Clothing,5,299.0,1495,Kanpur,Cash on Delivery,Delivered
+ORD1701,2025-03-23,Headphones,Electronics,2,399.0,798,Bengaluru,Net Banking,Delivered
+ORD1702,2025-11-14,Headphones,Electronics,4,399.0,1596,Pune,UPI,Delivered
+ORD1703,2025-02-04,T-Shirt,Clothing,4,999.0,3996,Lucknow,Debit Card,Delivered
+ORD1704,2025-05-24,SQL Guide,Books,1,1599.0,1599,Pune,Debit Card,Delivered
+ORD1705,2025-02-11,Power Bank,Electronics,4,399.0,1596,Kanpur,Debit Card,Delivered
+ORD1706,2025-08-03,Sunscreen,Beauty,1,799.0,799,Hyderabad,UPI,Delivered
+ORD1707,2025-10-11,Bedsheet,Home & Kitchen,2,399.0,798,Patna,Net Banking,Delivered
+ORD1708,2025-07-03,Keyboard,Electronics,5,799.0,3995,Pune,Debit Card,Delivered
+ORD1709,2025-06-06,SQL Guide,Books,1,199.0,199,Pune,Cash on Delivery,Delivered
+ORD1710,2025-01-07,Bedsheet,Home & Kitchen,5,1299.0,6495,Patna,Cash on Delivery,Delivered
+ORD1711,2025-06-27,Headphones,Electronics,3,1999.0,5997,Jaipur,UPI,Delivered
+ORD1712,2025-02-17,T-Shirt,Clothing,3,599.0,1797,Bengaluru,Debit Card,Delivered
+ORD1713,2025-01-24,Perfume,Beauty,5,199.0,995,Delhi,Credit Card,Delivered
+ORD1714,2025-10-19,Jeans,Clothing,3,299.0,897,Mumbai,Net Banking,Delivered
+ORD1715,2025-09-26,Kurta,Clothing,4,199.0,796,Hyderabad,Net Banking,Returned
+ORD1716,2025-02-07,Lamp,Home & Kitchen,5,1599.0,7995,Patna,Credit Card,Delivered
+ORD1717,2025-03-26,Wireless Mouse,Electronics,5,499.0,2495,Patna,Debit Card,Delivered
+ORD1718,2025-09-30,Data Analytics,Books,2,199.0,398,Kanpur,Credit Card,Delivered
+ORD1719,2025-11-21,Data Analytics,Books,1,999.0,999,Mumbai,UPI,Delivered
+ORD1720,2025-07-04,Mixer Grinder,Home & Kitchen,5,1999.0,9995,Bengaluru,Credit Card,Delivered
+ORD1721,2025-11-23,Headphones,Electronics,1,299.0,299,Lucknow,UPI,Cancelled
+ORD1722,2025-10-10,Power Bank,Electronics,5,299.0,1495,Lucknow,Cash on Delivery,Delivered
+ORD1723,2025-11-14,Power Bank,Electronics,4,799.0,3196,Kanpur,Credit Card,Delivered
+ORD1724,2025-01-18,Wireless Mouse,Electronics,5,1299.0,6495,Lucknow,Net Banking,Delivered
+ORD1725,2025-03-20,Lamp,Home & Kitchen,2,199.0,398,Patna,Debit Card,Delivered
+ORD1726,2025-11-19,Keyboard,Electronics,2,499.0,998,Delhi,Credit Card,Delivered
+ORD1727,2025-11-01,Water Bottle,Home & Kitchen,1,499.0,499,Jaipur,Credit Card,Delivered
+ORD1728,2025-07-03,Shoes,Clothing,4,1999.0,7996,Bengaluru,Debit Card,Delivered
+ORD1729,2025-01-24,Wireless Mouse,Electronics,1,199.0,199,Kanpur,Debit Card,Delivered
+ORD1730,2025-03-03,T-Shirt,Clothing,4,399.0,1596,Patna,Debit Card,Delivered
+ORD1731,2025-02-11,Excel Handbook,Books,3,1599.0,4797,Delhi,Credit Card,Delivered
+ORD1732,2025-02-26,T-Shirt,Clothing,3,1299.0,3897,Mumbai,Credit Card,Delivered
+ORD1733,2025-11-17,Power Bank,Electronics,5,799.0,3995,Jaipur,Net Banking,Returned
+ORD1734,2025-06-17,Headphones,Electronics,5,799.0,3995,Lucknow,Cash on Delivery,Delivered
+ORD1735,2025-07-06,SQL Guide,Books,1,1599.0,1599,Jaipur,Cash on Delivery,Cancelled
+ORD1736,2025-04-06,Kurta,Clothing,4,999.0,3996,Kolkata,Credit Card,Delivered
+ORD1737,2025-05-30,Kurta,Clothing,4,799.0,3196,Bengaluru,UPI,Delivered
+ORD1738,2025-07-30,Smart Watch,Electronics,2,799.0,1598,Lucknow,Credit Card,Delivered
+ORD1739,2025-04-07,Power Bank,Electronics,3,1999.0,5997,Kanpur,Debit Card,Delivered
+ORD1740,2025-04-07,Excel Handbook,Books,2,999.0,1998,Patna,Net Banking,Delivered
+ORD1741,2025-04-07,Shoes,Clothing,5,299.0,1495,Kanpur,Debit Card,Cancelled
+ORD1742,2025-04-15,Shampoo,Beauty,3,999.0,2997,Bengaluru,Credit Card,Delivered
+ORD1743,2025-05-06,Keyboard,Electronics,4,599.0,2396,Lucknow,Credit Card,Delivered
+ORD1744,2025-02-25,Data Analytics,Books,3,2999.0,8997,Lucknow,Debit Card,Delivered
+ORD1745,2025-07-18,Shampoo,Beauty,4,299.0,1196,Hyderabad,Cash on Delivery,Delivered
+ORD1746,2025-03-15,Keyboard,Electronics,1,2499.0,2499,Jaipur,UPI,Delivered
+ORD1747,2025-08-17,Wireless Mouse,Electronics,1,1299.0,1299,Hyderabad,Cash on Delivery,Delivered
+ORD1748,2025-09-30,Wireless Mouse,Electronics,4,199.0,796,Pune,Credit Card,Delivered
+ORD1749,2025-06-01,Perfume,Beauty,2,999.0,1998,Lucknow,Credit Card,Delivered
+ORD1750,2025-01-17,Sunscreen,Beauty,5,299.0,1495,Lucknow,Net Banking,Delivered
+ORD1751,2025-02-16,Jeans,Clothing,3,499.0,1497,Hyderabad,Net Banking,Cancelled
+ORD1752,2025-01-19,Jacket,Clothing,5,999.0,4995,Kolkata,UPI,Delivered
+ORD1753,2025-06-30,Cookware Set,Home & Kitchen,1,299.0,299,Lucknow,Credit Card,Delivered
+ORD1754,2025-06-26,Cookware Set,Home & Kitchen,1,2999.0,2999,Mumbai,Debit Card,Delivered
+ORD1755,2025-11-04,Shampoo,Beauty,3,1299.0,3897,Patna,Cash on Delivery,Delivered
+ORD1756,2025-01-25,Perfume,Beauty,1,199.0,199,Kolkata,Net Banking,Delivered
+ORD1757,2025-06-03,Jacket,Clothing,1,2499.0,2499,Kanpur,UPI,Delivered
+ORD1758,2025-03-09,Perfume,Beauty,4,399.0,1596,Delhi,Cash on Delivery,Delivered
+ORD1759,2025-09-26,Jacket,Clothing,2,2999.0,5998,Delhi,Cash on Delivery,Delivered
+ORD1760,2025-03-07,Power Bank,Electronics,4,1299.0,5196,Kanpur,Net Banking,Delivered
+ORD1761,2025-10-03,Cookware Set,Home & Kitchen,2,499.0,998,Mumbai,Cash on Delivery,Delivered
+ORD1762,2025-02-13,Sunscreen,Beauty,3,299.0,897,Patna,Net Banking,Delivered
+ORD1763,2025-05-03,Data Analytics,Books,4,499.0,1996,Jaipur,Debit Card,Delivered
+ORD1764,2025-02-22,Headphones,Electronics,4,2499.0,9996,Kanpur,Debit Card,Delivered
+ORD1765,2025-01-23,Bedsheet,Home & Kitchen,2,599.0,1198,Hyderabad,Debit Card,Delivered
+ORD1766,2025-11-24,Wireless Mouse,Electronics,2,599.0,1198,Patna,Credit Card,Delivered
+ORD1767,2025-10-21,Bedsheet,Home & Kitchen,2,2999.0,5998,Delhi,UPI,Delivered
+ORD1768,2025-08-11,Face Wash,Beauty,1,399.0,399,Kanpur,Cash on Delivery,Delivered
+ORD1769,2025-08-02,Keyboard,Electronics,2,599.0,1198,Delhi,Net Banking,Cancelled
+ORD1770,2025-12-20,Power Bank,Electronics,1,1999.0,1999,Mumbai,Debit Card,Delivered
+ORD1771,2025-01-08,Cookware Set,Home & Kitchen,1,299.0,299,Jaipur,Cash on Delivery,Delivered
+ORD1772,2025-09-10,Power Bank,Electronics,4,1999.0,7996,Patna,Credit Card,Delivered
+ORD1773,2025-06-16,Kurta,Clothing,4,299.0,1196,Kanpur,UPI,Cancelled
+ORD1774,2025-02-13,Kurta,Clothing,4,799.0,3196,Kolkata,UPI,Delivered
+ORD1775,2025-07-19,Bedsheet,Home & Kitchen,2,1299.0,2598,Patna,Net Banking,Delivered
+ORD1776,2025-08-08,T-Shirt,Clothing,3,299.0,897,Kolkata,Debit Card,Delivered
+ORD1777,2025-02-01,T-Shirt,Clothing,4,1999.0,7996,Hyderabad,Debit Card,Returned
+ORD1778,2025-12-09,Face Wash,Beauty,4,1299.0,5196,,UPI,Delivered
+ORD1779,2025-08-14,Shampoo,Beauty,1,599.0,599,Mumbai,Credit Card,Delivered
+ORD1780,2025-11-05,Jeans,Clothing,5,2999.0,14995,Bengaluru,UPI,Delivered
+ORD1781,2025-06-10,Data Analytics,Books,2,499.0,998,Pune,UPI,Delivered
+ORD1782,2025-12-16,Shoes,Clothing,2,599.0,1198,Kanpur,Debit Card,Delivered
+ORD1783,2025-02-03,T-Shirt,Clothing,4,1299.0,5196,Pune,Credit Card,Delivered
+ORD1784,2025-01-13,Excel Handbook,Books,2,799.0,1598,Mumbai,Credit Card,Delivered
+ORD1785,2025-04-18,Water Bottle,Home & Kitchen,2,2999.0,5998,Jaipur,Cash on Delivery,Returned
+ORD1786,2025-03-29,Smart Watch,Electronics,2,1999.0,3998,Kanpur,Cash on Delivery,Delivered
+ORD1787,2025-11-26,Perfume,Beauty,5,599.0,2995,Hyderabad,Net Banking,Delivered
+ORD1788,2025-09-12,Jeans,Clothing,4,399.0,1596,Bengaluru,Net Banking,Delivered
+ORD1789,2025-01-26,Jacket,Clothing,3,2999.0,8997,Kanpur,Net Banking,Cancelled
+ORD1790,2025-08-07,Kurta,Clothing,5,199.0,995,Kanpur,Debit Card,Delivered
+ORD1791,2025-12-02,Smart Watch,Electronics,4,1299.0,5196,Kolkata,UPI,Delivered
+ORD1792,2025-08-08,Keyboard,Electronics,5,199.0,995,Jaipur,Cash on Delivery,Delivered
+ORD1793,2025-08-14,Shoes,Clothing,5,299.0,1495,Kolkata,Net Banking,Delivered
+ORD1794,2025-11-20,Bedsheet,Home & Kitchen,2,799.0,1598,Kanpur,UPI,Delivered
+ORD1795,2025-05-23,Moisturizer,Beauty,2,2499.0,4998,Jaipur,Net Banking,Delivered
+ORD1796,2025-01-04,Shoes,Clothing,2,2999.0,5998,Pune,Cash on Delivery,Cancelled
+ORD1797,2025-04-11,Novel,Books,2,499.0,998,Jaipur,Credit Card,Delivered
+ORD1798,2025-09-17,Face Wash,Beauty,2,1599.0,3198,Delhi,Cash on Delivery,Delivered
+ORD1799,2025-12-20,Power Bank,Electronics,4,599.0,2396,Kanpur,Credit Card,Delivered
+ORD1800,2025-06-23,Headphones,Electronics,3,1299.0,3897,Kanpur,Credit Card,Cancelled
+ORD1801,2025-11-20,Cookware Set,Home & Kitchen,1,2499.0,2499,Delhi,UPI,Delivered
+ORD1802,2025-08-04,Bedsheet,Home & Kitchen,3,299.0,897,Kolkata,UPI,Delivered
+ORD1803,2025-07-14,Moisturizer,Beauty,4,2999.0,11996,Patna,Credit Card,Delivered
+ORD1804,2025-11-07,Novel,Books,1,2999.0,2999,Bengaluru,Cash on Delivery,Delivered
+ORD1805,2025-06-05,Smart Watch,Electronics,4,999.0,3996,Jaipur,UPI,Delivered
+ORD1806,2025-07-25,Kurta,Clothing,3,299.0,897,Bengaluru,Cash on Delivery,Delivered
+ORD1807,2025-09-06,Perfume,Beauty,4,999.0,3996,Bengaluru,Debit Card,Delivered
+ORD1808,2025-10-24,Excel Handbook,Books,2,1999.0,3998,Jaipur,Credit Card,Delivered
+ORD1809,2025-07-12,Shoes,Clothing,4,399.0,1596,Kanpur,Net Banking,Delivered
+ORD1810,2025-03-10,Face Wash,Beauty,1,199.0,199,Bengaluru,Net Banking,Delivered
+ORD1811,2025-11-02,SQL Guide,Books,3,499.0,1497,Pune,UPI,Delivered
+ORD1812,2025-04-18,Bedsheet,Home & Kitchen,1,499.0,499,Patna,UPI,Delivered
+ORD1813,2025-04-02,Data Analytics,Books,3,599.0,1797,Pune,Cash on Delivery,Cancelled
+ORD1814,2025-04-30,T-Shirt,Clothing,4,599.0,2396,Patna,UPI,Delivered
+ORD1815,2025-10-04,T-Shirt,Clothing,1,399.0,399,Pune,Debit Card,Delivered
+ORD1816,2025-06-21,Perfume,Beauty,5,999.0,4995,Jaipur,Debit Card,Delivered
+ORD1817,2025-11-18,T-Shirt,Clothing,1,199.0,199,Pune,Credit Card,Cancelled
+ORD1818,2025-10-10,Novel,Books,1,199.0,199,Bengaluru,Debit Card,Delivered
+ORD1819,2025-09-08,Shampoo,Beauty,5,799.0,3995,Kanpur,Cash on Delivery,Delivered
+ORD1820,2025-06-07,Power Bank,Electronics,1,599.0,599,Pune,Net Banking,Delivered
+ORD1821,2025-02-26,Headphones,Electronics,5,299.0,1495,Delhi,UPI,Delivered
+ORD1822,2025-07-28,SQL Guide,Books,3,999.0,2997,Hyderabad,Cash on Delivery,Cancelled
+ORD1823,2025-10-10,Kurta,Clothing,3,799.0,2397,Bengaluru,UPI,Delivered
+ORD1824,2025-02-16,Smart Watch,Electronics,1,1999.0,1999,Kanpur,Cash on Delivery,Delivered
+ORD1825,2025-06-16,Bedsheet,Home & Kitchen,4,299.0,1196,Delhi,Cash on Delivery,Delivered
+ORD1826,2025-02-07,Jeans,Clothing,4,299.0,1196,Hyderabad,Debit Card,Delivered
+ORD1827,2025-08-08,Moisturizer,Beauty,3,299.0,897,Kanpur,Cash on Delivery,Delivered
+ORD1828,2025-08-23,Jacket,Clothing,4,299.0,1196,Kanpur,Cash on Delivery,Delivered
+ORD1829,2025-05-15,Power Bank,Electronics,1,199.0,199,Kolkata,Net Banking,Delivered
+ORD1830,2025-12-25,Shampoo,Beauty,4,2999.0,11996,Kolkata,Cash on Delivery,Delivered
+ORD1831,2025-09-09,Novel,Books,1,399.0,399,Kanpur,Credit Card,Delivered
+ORD1832,2025-02-13,Smart Watch,Electronics,2,399.0,798,Patna,Credit Card,Delivered
+ORD1833,2025-12-08,Shoes,Clothing,3,799.0,2397,Mumbai,Net Banking,Returned
+ORD1834,2025-11-18,Wireless Mouse,Electronics,5,1299.0,6495,Kanpur,UPI,Delivered
+ORD1835,2025-08-07,Shoes,Clothing,5,1999.0,9995,Jaipur,Cash on Delivery,Delivered
+ORD1836,2025-12-23,SQL Guide,Books,3,499.0,1497,Patna,Debit Card,Delivered
+ORD1837,2025-11-20,Jacket,Clothing,1,1299.0,1299,Patna,UPI,Delivered
+ORD1838,2025-09-15,Wireless Mouse,Electronics,3,199.0,597,Bengaluru,Credit Card,Delivered
+ORD1839,2025-01-22,Shoes,Clothing,3,1999.0,5997,Kanpur,Debit Card,Delivered
+ORD1840,2025-03-10,Jeans,Clothing,4,1299.0,5196,Kanpur,Net Banking,Delivered
+ORD1841,2025-01-13,Smart Watch,Electronics,5,2999.0,14995,Lucknow,UPI,Cancelled
+ORD1842,2025-01-05,Perfume,Beauty,3,399.0,1197,Kanpur,Net Banking,Delivered
+ORD1843,2025-03-08,Water Bottle,Home & Kitchen,4,299.0,1196,Kanpur,Net Banking,Delivered
+ORD1844,2025-08-14,T-Shirt,Clothing,4,1599.0,6396,Hyderabad,Cash on Delivery,Delivered
+ORD1845,2025-11-22,Wireless Mouse,Electronics,5,2499.0,12495,Patna,Credit Card,Delivered
+ORD1846,2025-12-15,Novel,Books,1,2999.0,2999,Lucknow,Cash on Delivery,Delivered
+ORD1847,2025-10-01,Jeans,Clothing,5,999.0,4995,Jaipur,Net Banking,Delivered
+ORD1848,2025-06-25,Jeans,Clothing,2,2499.0,4998,Kanpur,UPI,Returned
+ORD1849,2025-01-02,Headphones,Electronics,2,2999.0,5998,Hyderabad,Debit Card,Delivered
+ORD1850,2025-10-28,Novel,Books,5,999.0,4995,Kolkata,Net Banking,Delivered
+ORD1851,2025-02-07,Keyboard,Electronics,5,2499.0,12495,Delhi,Net Banking,Delivered
+ORD1852,2025-03-05,Shampoo,Beauty,3,1599.0,4797,Kolkata,Debit Card,Delivered
+ORD1853,2025-01-11,Shoes,Clothing,5,499.0,2495,Kolkata,Debit Card,Delivered
+ORD1854,2025-06-13,Perfume,Beauty,2,2499.0,4998,Delhi,Debit Card,Delivered
+ORD1855,2025-04-13,Bedsheet,Home & Kitchen,3,2999.0,8997,Patna,Cash on Delivery,Delivered
+ORD1856,2025-05-06,Headphones,Electronics,2,299.0,598,Kolkata,Net Banking,Delivered
+ORD1857,2025-07-08,Data Analytics,Books,4,799.0,3196,Delhi,Cash on Delivery,Cancelled
+ORD1858,2025-06-26,Kurta,Clothing,1,799.0,799,Jaipur,Credit Card,Returned
+ORD1859,2025-09-12,Lamp,Home & Kitchen,2,799.0,1598,Pune,Net Banking,Delivered
+ORD1860,2025-09-16,Headphones,Electronics,1,599.0,599,Pune,Debit Card,Delivered
+ORD1861,2025-11-14,Headphones,Electronics,2,1999.0,3998,Hyderabad,Debit Card,Delivered
+ORD1862,2025-11-16,T-Shirt,Clothing,5,999.0,4995,Pune,Debit Card,Delivered
+ORD1863,2025-02-27,Lamp,Home & Kitchen,4,1299.0,5196,Delhi,UPI,Delivered
+ORD1864,2025-10-12,Mixer Grinder,Home & Kitchen,2,1999.0,3998,Bengaluru,Cash on Delivery,Delivered
+ORD1865,2025-04-03,Smart Watch,Electronics,1,1299.0,1299,Patna,Net Banking,Delivered
+ORD1866,2025-08-04,T-Shirt,Clothing,1,2499.0,2499,Mumbai,UPI,Returned
+ORD1867,2025-02-11,Cookware Set,Home & Kitchen,5,599.0,2995,Bengaluru,UPI,Delivered
+ORD1868,2025-05-09,Keyboard,Electronics,1,1599.0,1599,Kolkata,Cash on Delivery,Delivered
+ORD1869,2025-05-05,Kurta,Clothing,3,799.0,2397,Jaipur,Credit Card,Delivered
+ORD1870,2025-05-30,Keyboard,Electronics,2,2999.0,5998,Kanpur,Cash on Delivery,Delivered
+ORD1871,2025-04-27,Mixer Grinder,Home & Kitchen,3,199.0,597,Hyderabad,Debit Card,Delivered
+ORD1872,2025-11-29,Moisturizer,Beauty,4,1999.0,7996,Kolkata,Debit Card,Delivered
+ORD1873,2025-08-31,Novel,Books,3,199.0,597,Hyderabad,Credit Card,Delivered
+ORD1874,2025-10-26,Water Bottle,Home & Kitchen,3,499.0,1497,Kolkata,Debit Card,Cancelled
+ORD1875,2025-08-03,T-Shirt,Clothing,2,299.0,598,Kanpur,Debit Card,Delivered
+ORD1876,2025-12-23,T-Shirt,Clothing,2,199.0,398,Delhi,UPI,Cancelled
+ORD1877,2025-04-27,Cookware Set,Home & Kitchen,4,299.0,1196,Lucknow,Cash on Delivery,Cancelled
+ORD1878,2025-08-05,Power Bank,Electronics,1,999.0,999,Mumbai,UPI,Delivered
+ORD1879,2025-12-23,Headphones,Electronics,3,499.0,1497,Bengaluru,Cash on Delivery,Delivered
+ORD1880,2025-06-18,Excel Handbook,Books,2,299.0,598,Delhi,Net Banking,Delivered
+ORD1881,2025-03-31,Power Bank,Electronics,5,799.0,3995,Mumbai,UPI,Delivered
+ORD1882,2025-09-01,T-Shirt,Clothing,5,299.0,1495,Lucknow,Debit Card,Delivered
+ORD1883,2025-01-02,Keyboard,Electronics,3,499.0,1497,Mumbai,Debit Card,Delivered
+ORD1884,2025-09-27,Novel,Books,4,999.0,3996,Mumbai,Net Banking,Delivered
+ORD1885,2025-12-03,Shampoo,Beauty,2,2499.0,4998,Kolkata,UPI,Returned
+ORD1886,2025-01-09,Cookware Set,Home & Kitchen,4,299.0,1196,Delhi,UPI,Delivered
+ORD1887,2025-03-23,Jeans,Clothing,5,499.0,2495,Lucknow,Cash on Delivery,Delivered
+ORD1888,2025-04-24,SQL Guide,Books,3,399.0,1197,Patna,Net Banking,Delivered
+ORD1889,2025-04-22,Water Bottle,Home & Kitchen,4,1999.0,7996,Patna,Net Banking,Returned
+ORD1890,2025-10-20,T-Shirt,Clothing,4,499.0,1996,Delhi,Cash on Delivery,Delivered
+ORD1891,2025-08-22,Lamp,Home & Kitchen,5,1599.0,7995,Mumbai,Credit Card,Delivered
+ORD1892,2025-09-10,Shoes,Clothing,2,1599.0,3198,Kolkata,Credit Card,Delivered
+ORD1893,2025-05-21,Novel,Books,1,399.0,399,Mumbai,UPI,Cancelled
+ORD1894,2025-02-16,Wireless Mouse,Electronics,4,2999.0,11996,Delhi,Net Banking,Cancelled
+ORD1895,2025-11-26,Shampoo,Beauty,2,2999.0,5998,Hyderabad,Credit Card,Delivered
+ORD1896,2025-01-26,Bedsheet,Home & Kitchen,5,399.0,1995,Pune,Net Banking,Delivered
+ORD1897,2025-10-25,Jacket,Clothing,2,199.0,398,Bengaluru,Credit Card,Delivered
+ORD1898,2025-03-26,Keyboard,Electronics,2,299.0,598,Bengaluru,Cash on Delivery,Delivered
+ORD1899,2025-09-12,SQL Guide,Books,2,2499.0,4998,Pune,Credit Card,Delivered
+ORD1900,2025-10-08,Wireless Mouse,Electronics,3,499.0,1497,Pune,Debit Card,Delivered
+ORD1901,2025-06-19,Keyboard,Electronics,3,399.0,1197,Hyderabad,UPI,Delivered
+ORD1902,2025-05-15,Shoes,Clothing,1,999.0,999,Pune,Net Banking,Delivered
+ORD1903,2025-10-09,Kurta,Clothing,5,199.0,995,Lucknow,Debit Card,Delivered
+ORD1904,2025-04-27,Shoes,Clothing,2,299.0,598,Kanpur,UPI,Delivered
+ORD1905,2025-05-14,T-Shirt,Clothing,1,799.0,799,Patna,Credit Card,Delivered
+ORD1906,2025-11-26,Moisturizer,Beauty,1,1299.0,1299,Kolkata,Credit Card,Delivered
+ORD1907,2025-04-14,Bedsheet,Home & Kitchen,3,999.0,2997,Jaipur,UPI,Delivered
+ORD1908,2025-09-26,Headphones,Electronics,1,499.0,499,Kolkata,Credit Card,Cancelled
+ORD1909,2025-11-22,Headphones,Electronics,2,1299.0,2598,Lucknow,Debit Card,Delivered
+ORD1910,2025-05-13,Wireless Mouse,Electronics,4,2999.0,11996,Hyderabad,Cash on Delivery,Returned
+ORD1911,2025-01-12,Moisturizer,Beauty,4,299.0,1196,Delhi,Net Banking,Delivered
+ORD1912,2025-11-10,Headphones,Electronics,4,2499.0,9996,Mumbai,Cash on Delivery,Delivered
+ORD1913,2025-07-11,Wireless Mouse,Electronics,3,1999.0,5997,Mumbai,Credit Card,Delivered
+ORD1914,2025-10-09,Jeans,Clothing,3,1299.0,3897,Kolkata,UPI,Returned
+ORD1915,2025-12-12,Smart Watch,Electronics,3,799.0,2397,Patna,Net Banking,Cancelled
+ORD1916,2025-07-17,Perfume,Beauty,3,1999.0,5997,Bengaluru,Cash on Delivery,Delivered
+ORD1917,2025-03-17,SQL Guide,Books,2,499.0,998,Delhi,Net Banking,Delivered
+ORD1918,2025-12-13,Shoes,Clothing,5,399.0,1995,Pune,UPI,Delivered
+ORD1919,2025-01-31,Kurta,Clothing,3,2999.0,8997,Hyderabad,Credit Card,Delivered
+ORD1920,2025-12-25,Moisturizer,Beauty,3,299.0,897,Kolkata,Net Banking,Delivered
+ORD1921,2025-09-12,Excel Handbook,Books,5,499.0,2495,Bengaluru,Credit Card,Delivered
+ORD1922,2025-06-18,Wireless Mouse,Electronics,2,799.0,1598,Lucknow,UPI,Delivered
+ORD1923,2025-02-17,Smart Watch,Electronics,3,2999.0,8997,Mumbai,Debit Card,Delivered
+ORD1924,2025-12-25,Lamp,Home & Kitchen,2,799.0,1598,Patna,Debit Card,Delivered
+ORD1925,2025-04-14,Cookware Set,Home & Kitchen,5,1299.0,6495,Pune,Credit Card,Delivered
+ORD1926,2025-07-24,Water Bottle,Home & Kitchen,4,2999.0,11996,Kanpur,UPI,Delivered
+ORD1927,2025-06-27,Power Bank,Electronics,1,1299.0,1299,Delhi,Cash on Delivery,Delivered
+ORD1928,2025-10-07,Smart Watch,Electronics,1,1999.0,1999,Delhi,Cash on Delivery,Delivered
+ORD1929,2025-01-29,Cookware Set,Home & Kitchen,3,1999.0,5997,Lucknow,UPI,Delivered
+ORD1930,2025-07-05,Face Wash,Beauty,1,2499.0,2499,Bengaluru,Debit Card,Delivered
+ORD1931,2025-08-26,Perfume,Beauty,2,999.0,1998,Pune,Credit Card,Delivered
+ORD1932,2025-08-07,Lamp,Home & Kitchen,1,399.0,399,Pune,Net Banking,Cancelled
+ORD1933,2025-07-21,Mixer Grinder,Home & Kitchen,4,1999.0,7996,Kolkata,Net Banking,Delivered
+ORD1934,2025-01-16,T-Shirt,Clothing,3,1999.0,5997,Mumbai,UPI,Delivered
+ORD1935,2025-10-15,Bedsheet,Home & Kitchen,4,199.0,796,Pune,Debit Card,Delivered
+ORD1936,2025-11-13,Shampoo,Beauty,1,2999.0,2999,Bengaluru,UPI,Delivered
+ORD1937,2025-08-25,Perfume,Beauty,5,299.0,1495,Kolkata,Credit Card,Delivered
+ORD1938,2025-08-12,Shoes,Clothing,5,1999.0,9995,Pune,Cash on Delivery,Delivered
+ORD1939,2025-07-06,Smart Watch,Electronics,3,1599.0,4797,Delhi,Credit Card,Cancelled
+ORD1940,2025-11-16,Python Basics,Books,4,399.0,1596,Patna,Credit Card,Delivered
+ORD1941,2025-08-23,Lamp,Home & Kitchen,4,399.0,1596,Lucknow,Cash on Delivery,Returned
+ORD1942,2025-04-11,Moisturizer,Beauty,4,2499.0,9996,Delhi,Debit Card,Delivered
+ORD1943,2025-08-02,Keyboard,Electronics,4,499.0,1996,Kanpur,Debit Card,Cancelled
+ORD1944,2025-07-13,Moisturizer,Beauty,4,1299.0,5196,Jaipur,Credit Card,Delivered
+ORD1945,2025-07-10,Keyboard,Electronics,2,399.0,798,Mumbai,Net Banking,Delivered
+ORD1946,2025-10-08,Sunscreen,Beauty,3,999.0,2997,Mumbai,Net Banking,Delivered
+ORD1947,2025-05-21,Power Bank,Electronics,2,999.0,1998,Pune,UPI,Cancelled
+ORD1948,2025-05-26,Headphones,Electronics,5,599.0,2995,Mumbai,UPI,Delivered
+ORD1949,2025-08-02,Headphones,Electronics,2,799.0,1598,Bengaluru,Cash on Delivery,Delivered
+ORD1950,2025-05-15,Keyboard,Electronics,5,199.0,995,Lucknow,Debit Card,Delivered
+ORD1951,2025-08-17,Headphones,Electronics,2,1299.0,2598,Patna,Credit Card,Delivered
+ORD1952,2025-02-13,SQL Guide,Books,1,299.0,299,Pune,Cash on Delivery,Delivered
+ORD1953,2025-08-22,Smart Watch,Electronics,2,2499.0,4998,Kolkata,Cash on Delivery,Delivered
+ORD1954,2025-05-16,Jeans,Clothing,4,1299.0,5196,Jaipur,Cash on Delivery,Delivered
+ORD1955,2025-12-20,Kurta,Clothing,1,199.0,199,Kanpur,Credit Card,Delivered
+ORD1956,2025-07-09,Keyboard,Electronics,4,999.0,3996,Jaipur,Credit Card,Delivered
+ORD1957,2025-04-22,Data Analytics,Books,2,2999.0,5998,Patna,Cash on Delivery,Delivered
+ORD1958,2025-03-24,Power Bank,Electronics,2,1999.0,3998,Pune,Debit Card,Delivered
+ORD1959,2025-02-27,Kurta,Clothing,2,1999.0,3998,Mumbai,Credit Card,Delivered
+ORD1960,2025-03-19,Smart Watch,Electronics,2,1599.0,3198,Mumbai,Debit Card,Delivered
+ORD1961,2025-09-12,Power Bank,Electronics,3,399.0,1197,Lucknow,Credit Card,Cancelled
+ORD1962,2025-09-15,Shoes,Clothing,5,1599.0,7995,Patna,Debit Card,Delivered
+ORD1963,2025-08-10,Jacket,Clothing,5,2499.0,12495,Delhi,Net Banking,Delivered
+ORD1964,2025-07-19,Water Bottle,Home & Kitchen,4,999.0,3996,Lucknow,Cash on Delivery,Delivered
+ORD1965,2025-09-14,Lamp,Home & Kitchen,3,2499.0,7497,Lucknow,Net Banking,Delivered
+ORD1966,2025-05-17,Wireless Mouse,Electronics,2,299.0,598,Mumbai,Credit Card,Delivered
+ORD1967,2025-10-08,Excel Handbook,Books,4,299.0,1196,Kanpur,Credit Card,Delivered
+ORD1968,2025-02-18,Shoes,Clothing,3,399.0,1197,Pune,Net Banking,Delivered
+ORD1969,2025-06-10,Jeans,Clothing,4,199.0,796,Bengaluru,Net Banking,Delivered
+ORD1970,2025-07-05,Jacket,Clothing,1,599.0,599,Kolkata,Debit Card,Delivered
+ORD1971,2025-08-27,Mixer Grinder,Home & Kitchen,4,1599.0,6396,Kolkata,UPI,Delivered
+ORD1972,2025-06-26,SQL Guide,Books,3,2999.0,8997,Patna,Cash on Delivery,Delivered
+ORD1973,2025-04-28,Water Bottle,Home & Kitchen,1,1299.0,1299,Pune,Debit Card,Delivered
+ORD1974,2025-03-21,Bedsheet,Home & Kitchen,4,499.0,1996,Pune,UPI,Delivered
+ORD1975,2025-05-08,Shoes,Clothing,4,999.0,3996,Kanpur,Credit Card,Delivered
+ORD1976,2025-12-20,Jeans,Clothing,1,1599.0,1599,Kanpur,Cash on Delivery,Cancelled
+ORD1977,2025-05-21,Sunscreen,Beauty,1,299.0,299,Delhi,Cash on Delivery,Delivered
+ORD1978,2025-05-20,Face Wash,Beauty,4,1999.0,7996,Kanpur,Debit Card,Delivered
+ORD1979,2025-08-28,Lamp,Home & Kitchen,5,599.0,2995,Patna,Net Banking,Delivered
+ORD1980,2025-04-09,Headphones,Electronics,1,399.0,399,Kanpur,Debit Card,Cancelled
+ORD1981,2025-02-21,Excel Handbook,Books,2,799.0,1598,Lucknow,Credit Card,Delivered
+ORD1982,2025-03-05,Shoes,Clothing,4,1999.0,7996,Delhi,Cash on Delivery,Cancelled
+ORD1983,2025-04-10,SQL Guide,Books,5,1599.0,7995,Kanpur,UPI,Delivered
+ORD1984,2025-04-13,Keyboard,Electronics,4,1599.0,6396,Patna,Credit Card,Delivered
+ORD1985,2025-08-18,Novel,Books,3,299.0,897,Hyderabad,Net Banking,Delivered
+ORD1986,2025-03-27,Python Basics,Books,2,499.0,998,Kolkata,UPI,Delivered
+ORD1987,2025-05-13,Cookware Set,Home & Kitchen,3,499.0,1497,Kolkata,Debit Card,Delivered
+ORD1988,2025-11-30,SQL Guide,Books,4,399.0,1596,Delhi,Credit Card,Delivered
+ORD1989,2025-02-03,Python Basics,Books,3,799.0,2397,Kolkata,UPI,Delivered
+ORD1990,2025-07-31,Wireless Mouse,Electronics,5,399.0,1995,Lucknow,Debit Card,Delivered
+ORD1991,2025-08-07,Jacket,Clothing,2,2999.0,5998,Lucknow,Cash on Delivery,Delivered
+ORD1992,2025-11-22,Shampoo,Beauty,3,799.0,2397,Delhi,Cash on Delivery,Returned
+ORD1993,2025-10-02,Cookware Set,Home & Kitchen,5,1299.0,6495,Jaipur,Debit Card,Delivered
+ORD1994,2025-10-22,Jeans,Clothing,4,2499.0,9996,Lucknow,Cash on Delivery,Delivered
+ORD1995,2025-10-04,Wireless Mouse,Electronics,1,499.0,499,Pune,UPI,Delivered
+ORD1996,2025-08-13,Keyboard,Electronics,1,999.0,999,Pune,Debit Card,Returned
+ORD1997,2025-08-08,Headphones,Electronics,4,499.0,1996,Kanpur,Debit Card,Cancelled
+ORD1998,2025-11-27,Mixer Grinder,Home & Kitchen,4,299.0,1196,Delhi,UPI,Delivered
+ORD1999,2025-01-16,Power Bank,Electronics,3,299.0,897,Jaipur,UPI,Delivered
+ORD2000,2025-04-12,Sunscreen,Beauty,3,999.0,2997,Jaipur,Credit Card,Delivered
+ORD1006,2025-09-22,Novel,Books,2,1999.0,3998,Delhi,Cash on Delivery,Delivered
+ORD1021,2025-11-14,T-Shirt,Clothing,4,199.0,796,Bengaluru,Cash on Delivery,Returned
+ORD1046,2025-05-04,Headphones,Electronics,4,299.0,1196,Mumbai,UPI,Delivered
